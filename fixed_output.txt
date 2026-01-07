@@ -1,0 +1,1104 @@
+﻿
+================================================================================
+CH╞»╞áNG TR├îNH ─É├üNH GI├ü ─Éß╗ÿ CH├ìNH X├üC PH├éN LOß║áI INTENT
+================================================================================
+
+Γ£ô ─É├ú tß║úi file: data.xlsx
+Γ£ô C├íc sheet c├│ sß║╡n: ['Documents']
+
+============================================================
+Cß║ñU TR├ÜC Dß╗« LIß╗åU
+============================================================
+Sß╗æ h├áng: 85
+C├íc cß╗Öt: ['doc_id', 'document', 'description', 'examples', 'keyword', 'metadata']
+
+Mß║½u dß╗» liß╗çu (5 h├áng ─æß║ºu):
+   doc_id  ... metadata
+0       0  ...       {}
+1       1  ...       {}
+2       2  ...       {}
+3       3  ...       {}
+4       4  ...       {}
+
+[5 rows x 6 columns]
+============================================================
+
+Γ£ô Sß╗¡ dß╗Ñng cß╗Öt c├óu hß╗Åi: 'examples'
+Γ£ô Sß╗¡ dß╗Ñng cß╗Öt intent: 'document'
+
+================================================================================
+─É├â Tß║áO Bß╗ÿ C├éU Hß╗ÄI TEST: 34 c├óu hß╗Åi
+================================================================================
+
+1. C├óu hß╗Åi: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i d├╣ng c├╣ng ng├ón h├áng m├¼nh?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+
+2. C├óu hß╗Åi: C├ích chuyß╗ân khoß║ún nß╗Öi bß╗Ö tr├¬n app nh╞░ thß║┐ n├áo?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+
+3. C├óu hß╗Åi: C├ích chuyß╗ân khoß║ún Napas tr├¬n ß╗⌐ng dß╗Ñng n├áy nh╞░ thß║┐ n├áo?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas
+
+4. C├óu hß╗Åi: H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün nhanh 24/7
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas
+
+5. C├óu hß╗Åi: C├ích thß╗▒c hiß╗çn chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad nh╞░ thß║┐ n├áo?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad
+
+6. C├óu hß╗Åi: L├ám sao ─æß╗â chuyß╗ân tiß╗ün Citad cho c├íc giao dß╗ïch gi├í trß╗ï lß╗¢n?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad
+
+7. C├óu hß╗Åi: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün tß╗½ app n├áy sang ng├ón h├áng kh├íc?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc
+
+8. C├óu hß╗Åi: C├ích chuyß╗ân khoß║ún cho mß╗Öt ng╞░ß╗¥i kh├┤ng d├╣ng chung ng├ón h├áng vß╗¢i m├¼nh
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc
+
+9. C├óu hß╗Åi: C├ích chuyß╗ân khoß║ún v├áo sß╗æ thß║╗ ng├ón h├áng nh╞░ thß║┐ n├áo?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗
+
+10. C├óu hß╗Åi: H╞░ß╗¢ng dß║½n m├¼nh gß╗¡i tiß╗ün bß║▒ng d├úy sß╗æ in tr├¬n mß║╖t tr╞░ß╗¢c thß║╗
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗
+
+11. C├óu hß╗Åi: L├ám sao ─æß╗â thanh to├ín h├│a ─æ╞ín tiß╗ün ─æiß╗çn?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín ─æiß╗çn
+
+12. C├óu hß╗Åi: H╞░ß╗¢ng dß║½n c├ích ─æ├│ng tiß╗ün ─æiß╗çn qua app
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín ─æiß╗çn
+
+13. C├óu hß╗Åi: C├ích thanh to├ín h├│a ─æ╞ín tiß╗ün n╞░ß╗¢c tr├¬n app?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+
+14. C├óu hß╗Åi: H╞░ß╗¢ng dß║½n m├¼nh ─æ├│ng tiß╗ün n╞░ß╗¢c qua ß╗⌐ng dß╗Ñng
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+
+15. C├óu hß╗Åi: Tß║íi sao t├┤i chuyß╗ân khoß║ún bß╗ï b├ío lß╗ùi?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n lß╗ùi giao dß╗ïch
+
+16. C├óu hß╗Åi: Giao dß╗ïch chuyß╗ân tiß╗ün kh├┤ng th├ánh c├┤ng th├¼ phß║úi l├ám sao?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n lß╗ùi giao dß╗ïch
+
+17. C├óu hß╗Åi: H╞░ß╗¢ng dß║½n ─æ─âng k├╜ khoß║ún vay thß║┐ chß║Ñp
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n ─É─âng k├╜ vay thß║┐ chß║Ñp
+
+18. C├óu hß╗Åi: L├ám thß║┐ n├áo ─æß╗â xin vay c├│ t├ái sß║ún thß║┐ chß║Ñp?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n ─É─âng k├╜ vay thß║┐ chß║Ñp
+
+19. C├óu hß╗Åi: C├ích tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm ├┤ t├┤
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+
+20. C├óu hß╗Åi: H╞░ß╗¢ng dß║½n l├ám hß╗úp ─æß╗ông bß║úo hiß╗âm xe h╞íi
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+
+21. C├óu hß╗Åi: L├ám thß║┐ n├áo ─æß╗â mß╗ƒ t├ái khoß║ún c├í nh├ón?
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ t├ái khoß║ún c├í nh├ón
+
+22. C├óu hß╗Åi: H╞░ß╗¢ng dß║½n tß║ío t├ái khoß║ún mß╗¢i cho c├í nh├ón
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ t├ái khoß║ún c├í nh├ón
+
+23. C├óu hß╗Åi: C├ích mß╗ƒ sß╗ò tiß║┐t kiß╗çm trß╗▒c tuyß║┐n
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß╗ün gß╗¡i c├│ kß╗│ hß║ín trß╗▒c tuyß║┐n
+
+24. C├óu hß╗Åi: H╞░ß╗¢ng dß║½n gß╗¡i tiß║┐t kiß╗çm online
+   Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß╗ün gß╗¡i c├│ kß╗│ hß║ín trß╗▒c tuyß║┐n
+
+25. C├óu hß╗Åi: Xin ch├áo!
+   Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu ch├áo hß╗Åi
+
+26. C├óu hß╗Åi: Hello, t├┤i muß╗æn hß╗Åi vß╗ü dß╗ïch vß╗Ñ
+   Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu ch├áo hß╗Åi
+
+27. C├óu hß╗Åi: Cß║úm ╞ín bß║ín ─æ├ú hß╗ù trß╗ú!
+   Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu cß║úm ╞ín
+
+28. C├óu hß╗Åi: Thanks nhiß╗üu nh├⌐
+   Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu cß║úm ╞ín
+
+29. C├óu hß╗Åi: App rß║Ñt tuyß╗çt vß╗¥i!
+   Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu khen
+
+30. C├óu hß╗Åi: Dß╗ïch vß╗Ñ qu├í tß╗æt
+   Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu khen
+
+31. C├óu hß╗Åi: Tß║ím biß╗çt nh├⌐!
+   Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu ch├áo
+
+32. C├óu hß╗Åi: Bye bye
+   Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu ch├áo
+
+33. C├óu hß╗Åi: Cho t├┤i biß║┐t ch├¡nh s├ích vay ti├¬u d├╣ng
+   Intent mong ─æß╗úi: DOCUMENTS | Ch├¡nh s├ích vay
+
+34. C├óu hß╗Åi: Xin hß╗Åi vß╗ü c├íc ─æiß╗üu khoß║ún vay vß╗æn
+   Intent mong ─æß╗úi: DOCUMENTS | Ch├¡nh s├ích vay
+
+================================================================================
+Kß║╛T QUß║ó ─É├üNH GI├ü
+================================================================================
+
+Γ£ô C├óu hß╗Åi 1/34:
+  C├óu hß╗Åi test: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i d├╣ng c├╣ng ng├ón h├áng m├¼nh?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.27%
+  C├óu hß╗Åi khß╗¢p: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i d├╣ng c├╣ng ng├ón h├áng m├¼nh?
+C├ích chuyß╗ân khoß║ún nß╗Öi bß╗Ö tr├¬n app nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├íc b╞░ß╗¢c gß╗¡i tiß╗ün cho t├ái khoß║ún c├╣ng hß╗ç thß╗æng.
+T├┤i muß╗æn biß║┐t c├ích chuyß╗ân tiß╗ün cho mß╗Öt ng╞░ß╗¥i c┼⌐ng d├╣ng ng├ón h├áng n├áy.
+C├íc b╞░ß╗¢c thß╗▒c hiß╗çn chuyß╗ân khoß║ún c├╣ng bank l├á g├¼?
+Chß╗ë t├┤i c├ích bß║»n tiß╗ün cho bß║ín t├┤i d├╣ng c├╣ng app ng├ón h├áng n├áy vß╗¢i.
+Quy tr├¼nh chuyß╗ân khoß║ún nß╗Öi bß╗Ö nhanh nhß║Ñt hiß╗çn nay.
+Chuyß╗ân khoß║ún trong c├╣ng ng├ón h├áng th├¼ l├ám ß╗ƒ mß╗Ñc n├áo?
+T├┤i muß╗æn xem h╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün cho ng╞░ß╗¥i c├╣ng hß╗ç thß╗æng ng├ón h├áng.
+L├ám sao ─æß╗â thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün nß╗Öi bß╗Ö?
+C├ích chß╗ìn ng╞░ß╗¥i thß╗Ñ h╞░ß╗ƒng c├│ c├╣ng ng├ón h├áng vß╗¢i m├¼nh.
+H╞░ß╗¢ng dß║½n thao t├íc chuyß╗ân khoß║ún c├╣ng bank tr├¬n ─æiß╗çn thoß║íi.
+Cho hß╗Åi mß╗Ñc chuyß╗ân tiß╗ün nß╗Öi bß╗Ö nß║▒m ß╗ƒ ─æ├óu trong ß╗⌐ng dß╗Ñng?
+Muß╗æn gß╗¡i tiß╗ün cho ng╞░ß╗¥i c├╣ng bank th├¼ bß║Ñm v├áo phß║ºn n├áo?
+C├íc b╞░ß╗¢c ─æß╗â chuyß╗ân khoß║ún cho t├ái khoß║ún c├╣ng ng├ón h├áng.
+H╞░ß╗¢ng dß║½n chi tiß║┐t c├ích ck nß╗Öi bß╗Ö.
+C├ích chuyß╗ân tiß╗ün cho t├ái khoß║ún c├╣ng hß╗ç thß╗æng qua sß╗æ ─æiß╗çn thoß║íi.
+T├┤i cß║ºn t├¼m hiß╗âu vß╗ü t├¡nh n─âng chuyß╗ân khoß║ún trong c├╣ng ng├ón h├áng.
+L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i c├╣ng d├╣ng t├ái khoß║ún tß║íi ─æ├óy?
+H╞░ß╗¢ng dß║½n c├ích qu├⌐t m├ú QR ─æß╗â chuyß╗ân tiß╗ün nß╗Öi bß╗Ö.
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ô C├óu hß╗Åi 2/34:
+  C├óu hß╗Åi test: C├ích chuyß╗ân khoß║ún nß╗Öi bß╗Ö tr├¬n app nh╞░ thß║┐ n├áo?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 7.72%
+  C├óu hß╗Åi khß╗¢p: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i d├╣ng c├╣ng ng├ón h├áng m├¼nh?
+C├ích chuyß╗ân khoß║ún nß╗Öi bß╗Ö tr├¬n app nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├íc b╞░ß╗¢c gß╗¡i tiß╗ün cho t├ái khoß║ún c├╣ng hß╗ç thß╗æng.
+T├┤i muß╗æn biß║┐t c├ích chuyß╗ân tiß╗ün cho mß╗Öt ng╞░ß╗¥i c┼⌐ng d├╣ng ng├ón h├áng n├áy.
+C├íc b╞░ß╗¢c thß╗▒c hiß╗çn chuyß╗ân khoß║ún c├╣ng bank l├á g├¼?
+Chß╗ë t├┤i c├ích bß║»n tiß╗ün cho bß║ín t├┤i d├╣ng c├╣ng app ng├ón h├áng n├áy vß╗¢i.
+Quy tr├¼nh chuyß╗ân khoß║ún nß╗Öi bß╗Ö nhanh nhß║Ñt hiß╗çn nay.
+Chuyß╗ân khoß║ún trong c├╣ng ng├ón h├áng th├¼ l├ám ß╗ƒ mß╗Ñc n├áo?
+T├┤i muß╗æn xem h╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün cho ng╞░ß╗¥i c├╣ng hß╗ç thß╗æng ng├ón h├áng.
+L├ám sao ─æß╗â thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün nß╗Öi bß╗Ö?
+C├ích chß╗ìn ng╞░ß╗¥i thß╗Ñ h╞░ß╗ƒng c├│ c├╣ng ng├ón h├áng vß╗¢i m├¼nh.
+H╞░ß╗¢ng dß║½n thao t├íc chuyß╗ân khoß║ún c├╣ng bank tr├¬n ─æiß╗çn thoß║íi.
+Cho hß╗Åi mß╗Ñc chuyß╗ân tiß╗ün nß╗Öi bß╗Ö nß║▒m ß╗ƒ ─æ├óu trong ß╗⌐ng dß╗Ñng?
+Muß╗æn gß╗¡i tiß╗ün cho ng╞░ß╗¥i c├╣ng bank th├¼ bß║Ñm v├áo phß║ºn n├áo?
+C├íc b╞░ß╗¢c ─æß╗â chuyß╗ân khoß║ún cho t├ái khoß║ún c├╣ng ng├ón h├áng.
+H╞░ß╗¢ng dß║½n chi tiß║┐t c├ích ck nß╗Öi bß╗Ö.
+C├ích chuyß╗ân tiß╗ün cho t├ái khoß║ún c├╣ng hß╗ç thß╗æng qua sß╗æ ─æiß╗çn thoß║íi.
+T├┤i cß║ºn t├¼m hiß╗âu vß╗ü t├¡nh n─âng chuyß╗ân khoß║ún trong c├╣ng ng├ón h├áng.
+L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i c├╣ng d├╣ng t├ái khoß║ún tß║íi ─æ├óy?
+H╞░ß╗¢ng dß║½n c├ích qu├⌐t m├ú QR ─æß╗â chuyß╗ân tiß╗ün nß╗Öi bß╗Ö.
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ô C├óu hß╗Åi 3/34:
+  C├óu hß╗Åi test: C├ích chuyß╗ân khoß║ún Napas tr├¬n ß╗⌐ng dß╗Ñng n├áy nh╞░ thß║┐ n├áo?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 8.67%
+  C├óu hß╗Åi khß╗¢p: C├ích chuyß╗ân khoß║ún Napas tr├¬n ß╗⌐ng dß╗Ñng n├áy nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün nhanh 24/7.
+L├ám sao ─æß╗â d├╣ng dß╗ïch vß╗Ñ Napas ─æß╗â gß╗¡i tiß╗ün sang ng├ón h├áng kh├íc?
+Quy tr├¼nh thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch Napas nhß║¡n tiß╗ün ngay.
+Cho m├¼nh hß╗Åi c├ích chuyß╗ân khoß║ún li├¬n ng├ón h├áng nhanh qua Napas.
+Chuyß╗ân tiß╗ün Napas l├á g├¼ v├á l├ám thß║┐ n├áo ─æß╗â thß╗▒c hiß╗çn?
+C├íc b╞░ß╗¢c ─æß╗â bß║»n tiß╗ün tß╗⌐c th├¼ qua cß╗òng Napas.
+H╞░ß╗¢ng dß║½n chuyß╗ân khoß║ún nhanh ─æß║┐n sß╗æ t├ái khoß║ún bß║▒ng Napas.
+C├ích d├╣ng Napas ─æß╗â chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗ ng├ón h├áng kh├íc.
+Tß║íi sao t├┤i n├¬n chß╗ìn chuyß╗ân tiß╗ün Napas v├á c├ích d├╣ng ra sao?
+App chß╗ë t├┤i c├ích d├╣ng Napas ─æß╗â gß╗¡i tiß╗ün nhß║¡n ngay vß╗¢i.
+C├íc b╞░ß╗¢c x├íc thß╗▒c khi thß╗▒c hiß╗çn chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Napas.
+Chuyß╗ân tiß╗ün 24/7 qua Napas thß╗▒c hiß╗çn ß╗ƒ mß╗Ñc n├áo trong app?
+T├┤i muß╗æn chuyß╗ân tiß╗ün cho bß║ín nhß║¡n ─æ╞░ß╗úc lu├┤n, chß╗ë t├┤i c├ích l├ám Napas.
+H╞░ß╗¢ng dß║½n nß║íp hoß║╖c chuyß╗ân tiß╗ün th├┤ng qua cß╗òng thanh to├ín Napas.
+C├ích t├¼m ng├ón h├áng thß╗Ñ h╞░ß╗ƒng trong danh s├ích chuyß╗ân tiß╗ün Napas.
+Nß║┐u muß╗æn chuyß╗ân khoß║ún nhanh trong ng├áy lß╗à th├¼ d├╣ng Napas thß║┐ n├áo?
+L├ám sao ─æß╗â biß║┐t mß╗Öt giao dß╗ïch c├│ hß╗ù trß╗ú chuyß╗ân tiß╗ün nhanh Napas hay kh├┤ng?
+C├íc l╞░u ├╜ quan trß╗ìng khi sß╗¡ dß╗Ñng t├¡nh n─âng chuyß╗ân tiß╗ün Napas.
+H╞░ß╗¢ng dß║½n qu├⌐t m├ú VietQR ─æß╗â chuyß╗ân tiß╗ün nhanh qua Napas.
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ù C├óu hß╗Åi 4/34:
+  C├óu hß╗Åi test: H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün nhanh 24/7
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.49%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ô C├óu hß╗Åi 5/34:
+  C├óu hß╗Åi test: C├ích thß╗▒c hiß╗çn chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad nh╞░ thß║┐ n├áo?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 8.95%
+  C├óu hß╗Åi khß╗¢p: C├ích thß╗▒c hiß╗çn chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün th╞░ß╗¥ng li├¬n ng├ón h├áng.
+L├ám sao ─æß╗â chuyß╗ân tiß╗ün Citad cho c├íc giao dß╗ïch gi├í trß╗ï lß╗¢n?
+Quy tr├¼nh gß╗¡i tiß╗ün qua k├¬nh Citad cß╗ºa Ng├ón h├áng Nh├á n╞░ß╗¢c.
+Chuyß╗ân tiß╗ün Citad mß║Ñt bao l├óu v├á c├ích thß╗▒c hiß╗çn ra sao?
+H╞░ß╗¢ng dß║½n chuyß╗ân khoß║ún li├¬n ng├ón h├áng kh├┤ng phß║úi chuyß╗ân nhanh 24/7.
+T├┤i muß╗æn biß║┐t c├ích lß║¡p lß╗çnh chuyß╗ân tiß╗ün th╞░ß╗¥ng tr├¬n ß╗⌐ng dß╗Ñng.
+C├íc b╞░ß╗¢c ─æiß╗ün th├┤ng tin khi chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad.
+C├ích chß╗ìn chi nh├ính ng├ón h├áng khi thß╗▒c hiß╗çn chuyß╗ân tiß╗ün Citad.
+Tß║íi sao giao dß╗ïch lß╗¢n n├¬n d├╣ng Citad v├á c├ích l├ám nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├ích chuyß╗ân khoß║ún chß║¡m sang ng├ón h├áng kh├íc.
+C├íc quy ─æß╗ïnh vß╗ü thß╗¥i gian khi chuyß╗ân tiß╗ün qua k├¬nh Citad.
+L├ám thß║┐ n├áo ─æß╗â thß╗▒c hiß╗çn chuyß╗ân tiß╗ün li├¬n ng├ón h├áng trong giß╗¥ h├ánh ch├¡nh?
+T├┤i cß║ºn gß╗¡i mß╗Öt sß╗æ tiß╗ün rß║Ñt lß╗¢n, h├úy h╞░ß╗¢ng dß║½n t├┤i d├╣ng Citad.
+C├ích kiß╗âm tra trß║íng th├íi lß╗çnh chuyß╗ân tiß╗ün Citad ─æ├ú ─æi ch╞░a.
+H╞░ß╗¢ng dß║½n tra cß╗⌐u chi tiß║┐t giao dß╗ïch chuyß╗ân tiß╗ün qua Citad.
+C├íc th├┤ng tin bß║»t buß╗Öc khi thß╗▒c hiß╗çn chuyß╗ân tiß╗ün th╞░ß╗¥ng Citad l├á g├¼?
+L├ám sao ─æß╗â thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün kh├┤ng gß║Ñp qua Citad?
+H╞░ß╗¢ng dß║½n xß╗¡ l├╜ nß║┐u chuyß╗ân tiß╗ün Citad qu├í 24h ch╞░a nhß║¡n ─æ╞░ß╗úc.
+Quy tr├¼nh x├íc nhß║¡n lß╗çnh chuyß╗ân tiß╗ün Citad tß╗½ ph├¡a ng├ón h├áng.
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ô C├óu hß╗Åi 6/34:
+  C├óu hß╗Åi test: L├ám sao ─æß╗â chuyß╗ân tiß╗ün Citad cho c├íc giao dß╗ïch gi├í trß╗ï lß╗¢n?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 9.10%
+  C├óu hß╗Åi khß╗¢p: C├ích thß╗▒c hiß╗çn chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün th╞░ß╗¥ng li├¬n ng├ón h├áng.
+L├ám sao ─æß╗â chuyß╗ân tiß╗ün Citad cho c├íc giao dß╗ïch gi├í trß╗ï lß╗¢n?
+Quy tr├¼nh gß╗¡i tiß╗ün qua k├¬nh Citad cß╗ºa Ng├ón h├áng Nh├á n╞░ß╗¢c.
+Chuyß╗ân tiß╗ün Citad mß║Ñt bao l├óu v├á c├ích thß╗▒c hiß╗çn ra sao?
+H╞░ß╗¢ng dß║½n chuyß╗ân khoß║ún li├¬n ng├ón h├áng kh├┤ng phß║úi chuyß╗ân nhanh 24/7.
+T├┤i muß╗æn biß║┐t c├ích lß║¡p lß╗çnh chuyß╗ân tiß╗ün th╞░ß╗¥ng tr├¬n ß╗⌐ng dß╗Ñng.
+C├íc b╞░ß╗¢c ─æiß╗ün th├┤ng tin khi chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad.
+C├ích chß╗ìn chi nh├ính ng├ón h├áng khi thß╗▒c hiß╗çn chuyß╗ân tiß╗ün Citad.
+Tß║íi sao giao dß╗ïch lß╗¢n n├¬n d├╣ng Citad v├á c├ích l├ám nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├ích chuyß╗ân khoß║ún chß║¡m sang ng├ón h├áng kh├íc.
+C├íc quy ─æß╗ïnh vß╗ü thß╗¥i gian khi chuyß╗ân tiß╗ün qua k├¬nh Citad.
+L├ám thß║┐ n├áo ─æß╗â thß╗▒c hiß╗çn chuyß╗ân tiß╗ün li├¬n ng├ón h├áng trong giß╗¥ h├ánh ch├¡nh?
+T├┤i cß║ºn gß╗¡i mß╗Öt sß╗æ tiß╗ün rß║Ñt lß╗¢n, h├úy h╞░ß╗¢ng dß║½n t├┤i d├╣ng Citad.
+C├ích kiß╗âm tra trß║íng th├íi lß╗çnh chuyß╗ân tiß╗ün Citad ─æ├ú ─æi ch╞░a.
+H╞░ß╗¢ng dß║½n tra cß╗⌐u chi tiß║┐t giao dß╗ïch chuyß╗ân tiß╗ün qua Citad.
+C├íc th├┤ng tin bß║»t buß╗Öc khi thß╗▒c hiß╗çn chuyß╗ân tiß╗ün th╞░ß╗¥ng Citad l├á g├¼?
+L├ám sao ─æß╗â thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün kh├┤ng gß║Ñp qua Citad?
+H╞░ß╗¢ng dß║½n xß╗¡ l├╜ nß║┐u chuyß╗ân tiß╗ün Citad qu├í 24h ch╞░a nhß║¡n ─æ╞░ß╗úc.
+Quy tr├¼nh x├íc nhß║¡n lß╗çnh chuyß╗ân tiß╗ün Citad tß╗½ ph├¡a ng├ón h├áng.
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ù C├óu hß╗Åi 7/34:
+  C├óu hß╗Åi test: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün tß╗½ app n├áy sang ng├ón h├áng kh├íc?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 8.65%
+  C├óu hß╗Åi khß╗¢p: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i d├╣ng c├╣ng ng├ón h├áng m├¼nh?
+C├ích chuyß╗ân khoß║ún nß╗Öi bß╗Ö tr├¬n app nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├íc b╞░ß╗¢c gß╗¡i tiß╗ün cho t├ái khoß║ún c├╣ng hß╗ç thß╗æng.
+T├┤i muß╗æn biß║┐t c├ích chuyß╗ân tiß╗ün cho mß╗Öt ng╞░ß╗¥i c┼⌐ng d├╣ng ng├ón h├áng n├áy.
+C├íc b╞░ß╗¢c thß╗▒c hiß╗çn chuyß╗ân khoß║ún c├╣ng bank l├á g├¼?
+Chß╗ë t├┤i c├ích bß║»n tiß╗ün cho bß║ín t├┤i d├╣ng c├╣ng app ng├ón h├áng n├áy vß╗¢i.
+Quy tr├¼nh chuyß╗ân khoß║ún nß╗Öi bß╗Ö nhanh nhß║Ñt hiß╗çn nay.
+Chuyß╗ân khoß║ún trong c├╣ng ng├ón h├áng th├¼ l├ám ß╗ƒ mß╗Ñc n├áo?
+T├┤i muß╗æn xem h╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün cho ng╞░ß╗¥i c├╣ng hß╗ç thß╗æng ng├ón h├áng.
+L├ám sao ─æß╗â thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün nß╗Öi bß╗Ö?
+C├ích chß╗ìn ng╞░ß╗¥i thß╗Ñ h╞░ß╗ƒng c├│ c├╣ng ng├ón h├áng vß╗¢i m├¼nh.
+H╞░ß╗¢ng dß║½n thao t├íc chuyß╗ân khoß║ún c├╣ng bank tr├¬n ─æiß╗çn thoß║íi.
+Cho hß╗Åi mß╗Ñc chuyß╗ân tiß╗ün nß╗Öi bß╗Ö nß║▒m ß╗ƒ ─æ├óu trong ß╗⌐ng dß╗Ñng?
+Muß╗æn gß╗¡i tiß╗ün cho ng╞░ß╗¥i c├╣ng bank th├¼ bß║Ñm v├áo phß║ºn n├áo?
+C├íc b╞░ß╗¢c ─æß╗â chuyß╗ân khoß║ún cho t├ái khoß║ún c├╣ng ng├ón h├áng.
+H╞░ß╗¢ng dß║½n chi tiß║┐t c├ích ck nß╗Öi bß╗Ö.
+C├ích chuyß╗ân tiß╗ün cho t├ái khoß║ún c├╣ng hß╗ç thß╗æng qua sß╗æ ─æiß╗çn thoß║íi.
+T├┤i cß║ºn t├¼m hiß╗âu vß╗ü t├¡nh n─âng chuyß╗ân khoß║ún trong c├╣ng ng├ón h├áng.
+L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i c├╣ng d├╣ng t├ái khoß║ún tß║íi ─æ├óy?
+H╞░ß╗¢ng dß║½n c├ích qu├⌐t m├ú QR ─æß╗â chuyß╗ân tiß╗ün nß╗Öi bß╗Ö.
+  Kß║┐t quß║ú: SAI
+
+Γ£ô C├óu hß╗Åi 8/34:
+  C├óu hß╗Åi test: C├ích chuyß╗ân khoß║ún cho mß╗Öt ng╞░ß╗¥i kh├┤ng d├╣ng chung ng├ón h├áng vß╗¢i m├¼nh
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 9.78%
+  C├óu hß╗Åi khß╗¢p: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün tß╗½ app n├áy sang ng├ón h├áng kh├íc?
+H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c gß╗¡i tiß╗ün li├¬n ng├ón h├áng.
+C├ích chuyß╗ân khoß║ún cho mß╗Öt ng╞░ß╗¥i kh├┤ng d├╣ng chung ng├ón h├áng vß╗¢i m├¼nh.
+T├┤i muß╗æn biß║┐t c├ích bß║»n tiß╗ün sang ng├ón h├áng bß║ín.
+Quy tr├¼nh thß╗▒c hiß╗çn lß╗çnh chuyß╗ân khoß║ún ngo├ái hß╗ç thß╗æng l├á g├¼?
+Chß╗ë m├¼nh c├ích ck ngoß║íi mß║íng tr├¬n ß╗⌐ng dß╗Ñng n├áy vß╗¢i.
+Muß╗æn gß╗¡i tiß╗ün sang Vietcombank tß╗½ t├ái khoß║ún n├áy th├¼ l├ám thß║┐ n├áo?
+C├íc thao t├íc cß║ºn thiß║┐t khi chuyß╗ân tiß╗ün kh├┤ng c├╣ng bank.
+H╞░ß╗¢ng dß║½n c├ích chß╗ìn ng├ón h├áng thß╗Ñ h╞░ß╗ƒng trong danh s├ích khi chuyß╗ân khoß║ún.
+L├ám sao ─æß╗â nhß║¡p th├┤ng tin ng╞░ß╗¥i nhß║¡n ß╗ƒ mß╗Öt ng├ón h├áng kh├íc?
+T├┤i muß╗æn t├¼m hiß╗âu vß╗ü ph├¡ v├á hß║ín mß╗⌐c chuyß╗ân tiß╗ün sang ng├ón h├áng kh├íc.
+C├ích thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün sang t├ái khoß║ún tß║íi ng├ón h├áng ─æß╗æi t├íc.
+Chuyß╗ân khoß║ún li├¬n ng├ón h├áng th├¼ mß║Ñt bao l├óu tiß╗ün mß╗¢i tß╗¢i n╞íi?
+H╞░ß╗¢ng dß║½n c├ích l╞░u mß║½u ng╞░ß╗¥i nhß║¡n ß╗ƒ ng├ón h├áng kh├íc ─æß╗â d├╣ng cho lß║ºn sau.
+App n├áy c├│ cho ph├⌐p chuyß╗ân tiß╗ün sang tß║Ñt cß║ú c├íc ng├ón h├áng Viß╗çt Nam kh├┤ng?
+C├ích t├¼m t├¬n ng├ón h├áng thß╗Ñ h╞░ß╗ƒng nhanh nhß║Ñt trong mß╗Ñc chuyß╗ân tiß╗ün.
+T├┤i cß║ºn thß╗▒c hiß╗çn mß╗Öt lß╗çnh chuyß╗ân khoß║ún ra ngo├ái hß╗ç thß╗æng bank m├¼nh ─æang d├╣ng.
+C├íc b╞░ß╗¢c x├íc thß╗▒c OTP khi gß╗¡i tiß╗ün cho ng╞░ß╗¥i d├╣ng bank ngo├ái l├á g├¼?
+H╞░ß╗¢ng dß║½n xß╗¡ l├╜ nß║┐u kh├┤ng t├¼m thß║Ñy ng├ón h├áng m├¼nh muß╗æn chuyß╗ân tiß╗ün ─æß║┐n.
+C├ích kiß╗âm tra trß║íng th├íi giao dß╗ïch khi chuyß╗ân tiß╗ün sang ng├ón h├áng kh├íc.
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ô C├óu hß╗Åi 9/34:
+  C├óu hß╗Åi test: C├ích chuyß╗ân khoß║ún v├áo sß╗æ thß║╗ ng├ón h├áng nh╞░ thß║┐ n├áo?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 7.77%
+  C├óu hß╗Åi khß╗¢p: C├ích chuyß╗ân khoß║ún v├áo sß╗æ thß║╗ ng├ón h├áng nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n m├¼nh gß╗¡i tiß╗ün bß║▒ng d├úy sß╗æ in tr├¬n mß║╖t tr╞░ß╗¢c thß║╗.
+L├ám sao ─æß╗â chuyß╗ân tiß╗ün khi chß╗ë c├│ sß╗æ thß║╗ m├á kh├┤ng c├│ sß╗æ t├ái khoß║ún?
+Quy tr├¼nh thß╗▒c hiß╗çn giao dß╗ïch chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗ ATM.
+T├┤i muß╗æn biß║┐t c├ích nhß║¡p 16 sß╗æ tr├¬n thß║╗ ─æß╗â gß╗¡i tiß╗ün.
+Chß╗ë m├¼nh c├ích bß║»n tiß╗ün v├áo thß║╗ Visa hoß║╖c Mastercard qua app vß╗¢i.
+Mß╗Ñc chuyß╗ân tiß╗ün qua sß╗æ thß║╗ nß║▒m ß╗ƒ phß║ºn n├áo trong menu?
+C├íc b╞░ß╗¢c thß╗▒c hiß╗çn chuyß╗ân tiß╗ün nhanh ─æß║┐n sß╗æ thß║╗ Napas.
+Tß║íi sao n├¬n d├╣ng sß╗æ thß║╗ ─æß╗â chuyß╗ân tiß╗ün v├á c├ích d├╣ng ra sao?
+C├ích ph├ón biß╗çt khi n├áo cß║ºn nhß║¡p sß╗æ thß║╗ v├á khi n├áo nhß║¡p sß╗æ t├ái khoß║ún.
+T├┤i c├│ sß╗æ thß║╗ cß╗ºa bß║ín t├┤i, l├ám thß║┐ n├áo ─æß╗â gß╗¡i tiß╗ün cho hß╗ì tr├¬n app?
+H╞░ß╗¢ng dß║½n c├ích qu├⌐t hoß║╖c chß╗Ñp mß║╖t thß║╗ ─æß╗â lß║Ñy sß╗æ thß║╗ chuyß╗ân tiß╗ün.
+C├íc l╞░u ├╜ quan trß╗ìng ─æß╗â tr├ính nhß║¡p sai sß╗æ thß║╗ khi giao dß╗ïch.
+L├ám thß║┐ n├áo ─æß╗â biß║┐t ng├ón h├áng cß╗ºa ng╞░ß╗¥i nhß║¡n c├│ hß╗ù trß╗ú nhß║¡n tiß╗ün qua sß╗æ thß║╗ kh├┤ng?
+H╞░ß╗¢ng dß║½n tra cß╗⌐u t├¬n ng╞░ß╗¥i thß╗Ñ h╞░ß╗ƒng tß╗▒ ─æß╗Öng khi nhß║¡p sß╗æ thß║╗.
+Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗ c├│ an to├án kh├┤ng v├á thß╗▒c hiß╗çn c├íc b╞░ß╗¢c thß║┐ n├áo?
+C├ích l╞░u danh s├ích sß╗æ thß║╗ ng╞░ß╗¥i nhß║¡n th╞░ß╗¥ng xuy├¬n.
+T├┤i muß╗æn thß╗▒c hiß╗çn mß╗Öt lß╗çnh chuyß╗ân tiß╗ün dß╗▒a tr├¬n d├úy sß╗æ thß║╗.
+L├ám sao ─æß╗â biß║┐t d├úy sß╗æ m├¼nh ─æang c├│ l├á sß╗æ thß║╗ hay sß╗æ t├ái khoß║ún?
+H╞░ß╗¢ng dß║½n xß╗¡ l├╜ khi hß╗ç thß╗æng b├ío lß╗ùi "Sß╗æ thß║╗ kh├┤ng hß╗úp lß╗ç" hoß║╖c "Thß║╗ kh├┤ng tß╗ôn tß║íi".
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ù C├óu hß╗Åi 10/34:
+  C├óu hß╗Åi test: H╞░ß╗¢ng dß║½n m├¼nh gß╗¡i tiß╗ün bß║▒ng d├úy sß╗æ in tr├¬n mß║╖t tr╞░ß╗¢c thß║╗
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.07%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 11/34:
+  C├óu hß╗Åi test: L├ám sao ─æß╗â thanh to├ín h├│a ─æ╞ín tiß╗ün ─æiß╗çn?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín ─æiß╗çn
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 8.43%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 12/34:
+  C├óu hß╗Åi test: H╞░ß╗¢ng dß║½n c├ích ─æ├│ng tiß╗ün ─æiß╗çn qua app
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín ─æiß╗çn
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cha╠Ço ho╠ëi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 8.23%
+  C├óu hß╗Åi khß╗¢p: Ch├áo bß║ín
+Ch├áo Chatbot
+Xin ch├áo
+Xin ch├áo, t├┤i cß║ºn trß╗ú gi├║p
+Ch├áo support
+Ch├áo buß╗òi tß╗æi
+Ch├áo, bß║ín c├│ thß╗â h╞░ß╗¢ng dß║½n m├¼nh kh├┤ng?
+Hello
+Xin ch├áo, t├┤i lß║ºn ─æß║ºu sß╗¡ dß╗Ñng chatbot
+Ch├áo Sacombank
+Ch├áo bß║ín, m├¼nh cß║ºn trß╗ú gi├║p
+Ch├áo buß╗òi s├íng
+Xin ch├áo, t├┤i muß╗æn bß║»t ─æß║ºu
+Ch├áo bß║ín, t├┤i c├│ mß╗Öt sß╗æ c├óu hß╗Åi
+Ch├áo ng├ón h├áng sß╗æ
+Ch├áo buß╗òi chiß╗üu
+Cha╠Ço
+Xin ch├áo, m├¼nh muß╗æn hß╗Åi ch├║t
+  Kß║┐t quß║ú: SAI
+
+Γ£ô C├óu hß╗Åi 13/34:
+  C├óu hß╗Åi test: C├ích thanh to├ín h├│a ─æ╞ín tiß╗ün n╞░ß╗¢c tr├¬n app?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 7.01%
+  C├óu hß╗Åi khß╗¢p: C├ích nß╗Öp tiß╗ün n╞░ß╗¢c tr├¬n ß╗⌐ng dß╗Ñng n├áy nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c vß╗¢i.
+L├ám sao ─æß╗â ─æ├│ng tiß╗ün n╞░ß╗¢c qua ng├ón h├áng?
+Quy tr├¼nh tra cß╗⌐u h├│a ─æ╞ín n╞░ß╗¢c trß╗▒c tuyß║┐n l├á g├¼?
+Cho m├¼nh xem h╞░ß╗¢ng dß║½n nß╗Öp tiß╗ün n╞░ß╗¢c cho c├┤ng ty cß║Ñp n╞░ß╗¢c.
+Cß║ºn th├┤ng tin g├¼ ─æß╗â thanh to├ín tiß╗ün n╞░ß╗¢c tr├¬n ─æiß╗çn thoß║íi?
+C├íc b╞░ß╗¢c ─æß╗â c├ái ─æß║╖t thanh to├ín tiß╗ün n╞░ß╗¢c tß╗▒ ─æß╗Öng h├áng th├íng l├á g├¼?
+T├┤i muß╗æn t├¼m hiß╗âu vß╗ü chß╗⌐c n─âng ─æ├│ng tiß╗ün n╞░ß╗¢c cß╗ºa app.
+Chß╗ë m├¼nh c├ích nhß║¡p m├ú kh├ích h├áng ─æß╗â trß║ú tiß╗ün n╞░ß╗¢c.
+T├┤i ch╞░a biß║┐t c├ích nß╗Öp tiß╗ün n╞░ß╗¢c, hß╗ç thß╗æng chß╗ë t├┤i vß╗¢i.
+Thß╗º tß╗Ñc thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c online gß╗ôm nhß╗»ng g├¼?
+App c├│ hß╗ù trß╗ú ─æ├│ng tiß╗ün n╞░ß╗¢c kh├┤ng v├á l├ám thß║┐ n├áo ─æß╗â d├╣ng?
+T├¼m b├ái viß║┐t h╞░ß╗¢ng dß║½n nß╗Öp tiß╗ün n╞░ß╗¢c nhanh nhß║Ñt.
+C├íc b╞░ß╗¢c chß╗ìn ─æ╞ín vß╗ï cß║Ñp n╞░ß╗¢c ─æß╗â trß║ú tiß╗ün l├á g├¼?
+Thanh to├ín tiß╗ün n╞░ß╗¢c tr├¬n n├áy c├│ an to├án kh├┤ng v├á c├ích l├ám ra sao?
+L├ám thß║┐ n├áo ─æß╗â biß║┐t m├¼nh ─æ├ú nß╗Öp tiß╗ün n╞░ß╗¢c th├ánh c├┤ng?
+H╞░ß╗¢ng dß║½n li├¬n kß║┐t m├ú sß╗æ kh├ích h├áng n╞░ß╗¢c ─æß╗â tß╗▒ ─æß╗Öng tr├¡ch tiß╗ün.
+Cho xin quy tr├¼nh trß║ú tiß╗ün n╞░ß╗¢c qua sß╗æ hß╗úp ─æß╗ông thß╗ºy cß╗Ñc.
+T├┤i muß╗æn biß║┐t c├ích kiß╗âm tra lß╗ïch sß╗¡ nß╗Öp tiß╗ün n╞░ß╗¢c.
+Cß║ºn l╞░u ├╜ g├¼ khi ─æ├│ng tiß╗ün n╞░ß╗¢c qua t├ái khoß║ún ng├ón h├áng?
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ù C├óu hß╗Åi 14/34:
+  C├óu hß╗Åi test: H╞░ß╗¢ng dß║½n m├¼nh ─æ├│ng tiß╗ün n╞░ß╗¢c qua ß╗⌐ng dß╗Ñng
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cha╠Ço ho╠ëi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.66%
+  C├óu hß╗Åi khß╗¢p: Ch├áo bß║ín
+Ch├áo Chatbot
+Xin ch├áo
+Xin ch├áo, t├┤i cß║ºn trß╗ú gi├║p
+Ch├áo support
+Ch├áo buß╗òi tß╗æi
+Ch├áo, bß║ín c├│ thß╗â h╞░ß╗¢ng dß║½n m├¼nh kh├┤ng?
+Hello
+Xin ch├áo, t├┤i lß║ºn ─æß║ºu sß╗¡ dß╗Ñng chatbot
+Ch├áo Sacombank
+Ch├áo bß║ín, m├¼nh cß║ºn trß╗ú gi├║p
+Ch├áo buß╗òi s├íng
+Xin ch├áo, t├┤i muß╗æn bß║»t ─æß║ºu
+Ch├áo bß║ín, t├┤i c├│ mß╗Öt sß╗æ c├óu hß╗Åi
+Ch├áo ng├ón h├áng sß╗æ
+Ch├áo buß╗òi chiß╗üu
+Cha╠Ço
+Xin ch├áo, m├¼nh muß╗æn hß╗Åi ch├║t
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 15/34:
+  C├óu hß╗Åi test: Tß║íi sao t├┤i chuyß╗ân khoß║ún bß╗ï b├ío lß╗ùi?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n lß╗ùi giao dß╗ïch
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 7.78%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ô C├óu hß╗Åi 16/34:
+  C├óu hß╗Åi test: Giao dß╗ïch chuyß╗ân tiß╗ün kh├┤ng th├ánh c├┤ng th├¼ phß║úi l├ám sao?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n lß╗ùi giao dß╗ïch
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n lß╗ùi giao dß╗ïch
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 9.56%
+  C├óu hß╗Åi khß╗¢p: Tß║íi sao t├┤i chuyß╗ân khoß║ún bß╗ï b├ío lß╗ùi?
+Giao dß╗ïch chuyß╗ân tiß╗ün kh├┤ng th├ánh c├┤ng th├¼ phß║úi l├ám sao?
+Tiß╗ün trong t├ái khoß║ún ─æ├ú bß╗ï trß╗½ nh╞░ng ng╞░ß╗¥i nhß║¡n ch╞░a thß║Ñy tiß╗ün.
+H╞░ß╗¢ng dß║½n c├ích xß╗¡ l├╜ khi lß╗çnh chuyß╗ân tiß╗ün bß╗ï treo.
+T├┤i gß║╖p sß╗▒ cß╗æ khi ─æang chuyß╗ân khoß║ún, h├úy gi├║p t├┤i.
+L├ám thß║┐ n├áo ─æß╗â b├ío c├ío mß╗Öt giao dß╗ïch bß╗ï lß╗ùi?
+Tß║íi sao app b├ío "Giao dß╗ïch kh├┤ng thß╗▒c hiß╗çn ─æ╞░ß╗úc"?
+H╞░ß╗¢ng dß║½n tra cß╗⌐u nguy├¬n nh├ón chuyß╗ân tiß╗ün thß║Ñt bß║íi.
+T├┤i phß║úi l├ám g├¼ nß║┐u chuyß╗ân nhß║ºm sß╗æ t├ái khoß║ún hoß║╖c sai t├¬n?
+C├ích li├¬n hß╗ç hß╗ù trß╗ú khi giao dß╗ïch bß╗ï b├ío lß╗ùi hß╗ç thß╗æng.
+Tß║íi sao lß╗çnh chuyß╗ân tiß╗ün cß╗ºa t├┤i ß╗ƒ trß║íng th├íi "─Éang xß╗¡ l├╜" qu├í l├óu?
+H╞░ß╗¢ng dß║½n c├ích lß║Ñy lß║íi tiß╗ün khi giao dß╗ïch bß╗ï lß╗ùi.
+App bß╗ï v─âng ra khi ─æang chuyß╗ân tiß╗ün th├¼ c├│ sao kh├┤ng?
+L├ám sao ─æß╗â kiß╗âm tra m├ú lß╗ùi giao dß╗ïch n├áy ngh─⌐a l├á g├¼?
+T├┤i chuyß╗ân khoß║ún xong nh╞░ng kh├┤ng nhß║¡n ─æ╞░ß╗úc th├┤ng b├ío x├íc nhß║¡n.
+C├ích y├¬u cß║ºu r├á so├ít lß║íi mß╗Öt m├│n tiß╗ün bß╗ï lß╗ùi.
+H╞░ß╗¢ng dß║½n xß╗¡ l├╜ lß╗ùi kh├┤ng nhß║¡n ─æ╞░ß╗úc m├ú OTP khi chuyß╗ân tiß╗ün.
+Tß║íi sao sß╗æ d╞░ ─æ├ú giß║úm m├á giao dß╗ïch vß║½n b├ío ch╞░a ho├án tß║Ñt?
+T├┤i cß║ºn h╞░ß╗¢ng dß║½n vß╗ü viß╗çc giß║úi quyß║┐t c├íc vß║Ñn ─æß╗ü ph├ít sinh khi chuyß╗ân khoß║ún.
+Phß║úi l├ám g├¼ khi hß╗ç thß╗æng b├ío "Ng├ón h├áng thß╗Ñ h╞░ß╗ƒng ─æang bß║úo tr├¼"?
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ù C├óu hß╗Åi 17/34:
+  C├óu hß╗Åi test: H╞░ß╗¢ng dß║½n ─æ─âng k├╜ khoß║ún vay thß║┐ chß║Ñp
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n ─É─âng k├╜ vay thß║┐ chß║Ñp
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 9.34%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 18/34:
+  C├óu hß╗Åi test: L├ám thß║┐ n├áo ─æß╗â xin vay c├│ t├ái sß║ún thß║┐ chß║Ñp?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n ─É─âng k├╜ vay thß║┐ chß║Ñp
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 6.06%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 19/34:
+  C├óu hß╗Åi test: C├ích tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm ├┤ t├┤
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+  Intent dß╗▒ ─æo├ín: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 6.21%
+  C├óu hß╗Åi khß╗¢p: Mß╗ƒ trang mua bß║úo hiß╗âm ├┤ t├┤ ngay cho t├┤i.
+Cho t├┤i v├áo mß╗Ñc ─æ─âng k├╜ bß║úo hiß╗âm tr├ích nhiß╗çm d├ón sß╗▒ xe h╞íi.
+Mua bß║úo hiß╗âm th├ón vß╗Å xe lu├┤n b├óy giß╗¥.
+Mß╗ƒ t├¡nh n─âng tß║ío mß╗¢i hß╗úp ─æß╗ông bß║úo hiß╗âm ├┤ t├┤.
+V├áo mß╗Ñc bß║úo hiß╗âm xe h╞íi tr├¬n ß╗⌐ng dß╗Ñng.
+Cho t├┤i thß╗▒c hiß╗çn lß╗çnh mua bß║úo hiß╗âm vß║¡t chß║Ñt xe.
+─Éi tß╗¢i m├án h├¼nh nhß║¡p th├┤ng tin biß╗ân sß╗æ xe ─æß╗â mua bß║úo hiß╗âm.
+Mß╗ƒ menu ─æ─âng k├╜ bß║úo hiß╗âm phi nh├ón thß╗ì cho ├┤ t├┤.
+T├┤i muß╗æn tß║ío mß╗Öt hß╗úp ─æß╗ông bß║úo hiß╗âm xe ngay tr├¬n app.
+Truy cß║¡p v├áo phß║ºn mua bß║úo hiß╗âm ├┤ t├┤ trß╗▒c tuyß║┐n.
+─É─âng k├╜ bß║úo hiß╗âm xe h╞íi lu├┤n.
+Mß╗ƒ chß╗⌐c n─âng khß╗ƒi tß║ío ─æ╞ín bß║úo hiß╗âm ├┤ t├┤.
+Chuyß╗ân sang m├án h├¼nh nß╗Öp hß╗ô s╞í bß║úo hiß╗âm xe.
+T├┤i muß╗æn v├áo phß║ºn mua bß║úo hiß╗âm ├┤ t├┤ ngay l├║c n├áy.
+T├¼m v├á mß╗ƒ chß╗ù ─æ─âng k├╜ bß║úo hiß╗âm xe hß╗Ö c├íi
+N├║t bß║»t ─æß║ºu tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm ├┤ t├┤ ß╗ƒ ─æ├óu, mß╗ƒ n├│ ra ─æi.
+V├áo mß╗Ñc dß╗ïch vß╗Ñ bß║úo hiß╗âm, chß╗ìn bß║úo hiß╗âm ├┤ t├┤.
+Mß╗ƒ screen ─æiß╗ün ─æ╞ín bß║úo hiß╗âm vß║¡t chß║Ñt xe h╞íi.
+Cho t├┤i thß╗▒c hiß╗çn ─æ─âng k├╜ bß║úo hiß╗âm xe ngay.
+─Éiß╗üu h╞░ß╗¢ng ─æß║┐n trang thanh to├ín bß║úo hiß╗âm ├┤ t├┤ bß║»t buß╗Öc.
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 20/34:
+  C├óu hß╗Åi test: H╞░ß╗¢ng dß║½n l├ám hß╗úp ─æß╗ông bß║úo hiß╗âm xe h╞íi
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 11.58%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 21/34:
+  C├óu hß╗Åi test: L├ám thß║┐ n├áo ─æß╗â mß╗ƒ t├ái khoß║ún c├í nh├ón?
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ t├ái khoß║ún c├í nh├ón
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.93%
+  C├óu hß╗Åi khß╗¢p: App m├¼nh c├│ nhß╗»ng c├ích chuyß╗ân tiß╗ün n├áo vß║¡y?
+H╞░ß╗¢ng dß║½n t├┤i c├ích sß╗¡ dß╗Ñng chß╗⌐c n─âng chuyß╗ân khoß║ún.
+T├┤i muß╗æn chuyß╗ân tiß╗ün th├¼ phß║úi v├áo ─æ├óu?
+Cho t├┤i xem danh s├ích c├íc dß╗ïch vß╗Ñ chuyß╗ân tiß╗ün cß╗ºa ng├ón h├áng.
+L├ám thß║┐ n├áo ─æß╗â thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch gß╗¡i tiß╗ün?
+Chß╗ë t├┤i c├íc b╞░ß╗¢c c╞í bß║ún ─æß╗â chuyß╗ân khoß║ún tr├¬n app.
+T├┤i cß║ºn gß╗¡i tiß╗ün cho ng╞░ß╗¥i kh├íc, h├úy h╞░ß╗¢ng dß║½n t├┤i.
+Mß╗Ñc chuyß╗ân tiß╗ün nß║▒m ß╗ƒ phß║ºn n├áo trong ß╗⌐ng dß╗Ñng n├áy?
+H╞░ß╗¢ng dß║½n c├íc thao t├íc cß║ºn thiß║┐t ─æß╗â bß║»t ─æß║ºu chuyß╗ân tiß╗ün.
+T├┤i mß╗¢i d├╣ng app, h├úy chß╗ë t├┤i c├ích chuyß╗ân khoß║ún.
+C├íc ph╞░╞íng thß╗⌐c chuyß╗ân khoß║ún hiß╗çn c├│ tr├¬n ß╗⌐ng dß╗Ñng l├á g├¼?
+Cho hß╗Åi l├ám sao ─æß╗â thß╗▒c hiß╗çn lß╗çnh gß╗¡i tiß╗ün ─æi?
+T╞░ vß║Ñn cho t├┤i c├ích chuyß╗ân tiß╗ün ph├╣ hß╗úp nhß║Ñt.
+T├┤i muß╗æn biß║┐t vß╗ü c├íc t├¡nh n─âng giao dß╗ïch chuyß╗ân tiß╗ün.
+H╞░ß╗¢ng dß║½n c├ích thß╗▒c hiß╗çn mß╗Öt m├│n tiß╗ün chuyß╗ân ─æi.
+T├¼m cho t├┤i mß╗Ñc chuyß╗ân tiß╗ün.
+C├ích bß║»t ─æß║ºu mß╗Öt giao dß╗ïch chuyß╗ân khoß║ún mß╗¢i.
+T├┤i muß╗æn t├¼m hiß╗âu vß╗ü menu chuyß╗ân tiß╗ün.
+L├ám sao ─æß╗â chß╗ìn ─æ╞░ß╗úc c├ích chuyß╗ân khoß║ún tr├¬n app?
+H╞░ß╗¢ng dß║½n tß╗òng qu├ít vß╗ü viß╗çc gß╗¡i tiß╗ün qua ng├ón h├áng ─æiß╗çn tß╗¡.
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 22/34:
+  C├óu hß╗Åi test: H╞░ß╗¢ng dß║½n tß║ío t├ái khoß║ún mß╗¢i cho c├í nh├ón
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ t├ái khoß║ún c├í nh├ón
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.77%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 23/34:
+  C├óu hß╗Åi test: C├ích mß╗ƒ sß╗ò tiß║┐t kiß╗çm trß╗▒c tuyß║┐n
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß╗ün gß╗¡i c├│ kß╗│ hß║ín trß╗▒c tuyß║┐n
+  Intent dß╗▒ ─æo├ín: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Thanh to├ín h├│a ─æ╞ín bß║úo hiß╗âm
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.74%
+  C├óu hß╗Åi khß╗¢p: Mß╗ƒ trang thanh to├ín bß║úo hiß╗âm ngay cho t├┤i.
+Cho t├┤i ─æi ─æ├│ng tiß╗ün bß║úo hiß╗âm.
+Nß╗Öp ph├¡ bß║úo hiß╗âm ngay b├óy giß╗¥.
+Mß╗ƒ t├¡nh n─âng thanh to├ín h├│a ─æ╞ín bß║úo hiß╗âm.
+V├áo mß╗Ñc bß║úo hiß╗âm tr├¬n app.
+Thanh to├ín ph├¡ bß║úo hiß╗âm Prudential gi├║p t├┤i.
+─Éi tß╗¢i m├án h├¼nh nhß║¡p sß╗æ hß╗úp ─æß╗ông bß║úo hiß╗âm.
+Mß╗ƒ menu nß╗Öp ph├¡ bß║úo hiß╗âm AIA.
+Cho t├┤i trß║ú tiß╗ün bß║úo hiß╗âm cß╗ºa kß╗│ n├áy.
+Truy cß║¡p v├áo phß║ºn nß╗Öp ph├¡ bß║úo hiß╗âm.
+─É├│ng ph├¡ bß║úo hiß╗âm lu├┤n.
+Mß╗ƒ chß╗⌐c n─âng thanh to├ín bß║úo hiß╗âm trß╗▒c tuyß║┐n.
+Chuyß╗ân sang m├án h├¼nh h├│a ─æ╞ín bß║úo hiß╗âm.
+T├┤i muß╗æn trß║ú ph├¡ bß║úo hiß╗âm lu├┤n tr├¬n app.
+T├¼m v├á mß╗ƒ chß╗ù nß╗Öp ph├¡ bß║úo hiß╗âm hß╗Ö c├íi.
+N├║t ─æ├│ng tiß╗ün bß║úo hiß╗âm ß╗ƒ ─æ├óu, mß╗ƒ n├│ ra ─æi.
+V├áo thanh to├ín h├│a ─æ╞ín, chß╗ìn mß╗Ñc bß║úo hiß╗âm.
+Mß╗ƒ screen thanh to├ín bß║úo hiß╗âm nhanh.
+Cho t├┤i nß╗Öp ph├¡ bß║úo hiß╗âm bß║▒ng t├ái khoß║ún n├áy.
+─Éiß╗üu h╞░ß╗¢ng ─æß║┐n trang thanh to├ín dß╗ïch vß╗Ñ bß║úo hiß╗âm.
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 24/34:
+  C├óu hß╗Åi test: H╞░ß╗¢ng dß║½n gß╗¡i tiß║┐t kiß╗çm online
+  Intent mong ─æß╗úi: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß╗ün gß╗¡i c├│ kß╗│ hß║ín trß╗▒c tuyß║┐n
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 9.56%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 25/34:
+  C├óu hß╗Åi test: Xin ch├áo!
+  Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu ch├áo hß╗Åi
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cß║úm ╞ín
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 1.88%
+  C├óu hß╗Åi khß╗¢p: Cß║úm ╞ín bß║ín ─æ├ú h╞░ß╗¢ng dß║½n chi tiß║┐t
+M├¼nh rß║Ñt biß║┐t ╞ín sß╗▒ gi├║p ─æß╗í cß╗ºa bß║ín
+Xin cß║úm ╞ín bß║ín ─æ├ú cung cß║Ñp h╞░ß╗¢ng dß║½n
+Cß║úm ╞ín v├¼ ─æ├ú cung cß║Ñp th├┤ng tin chi tiß║┐t
+Xin cß║úm ╞ín ch├ón th├ánh
+Rß║Ñt cß║úm ╞ín bß║ín ─æ├ú cß║¡p nhß║¡t th├┤ng tin
+Rß║Ñt cß║úm ╞ín v├¼ ─æ├ú giß║úi th├¡ch kß╗╣
+Cß║úm ╞ín nhiß╗üu, m├¼nh sß║╜ thß╗¡ nghiß╗çm ngay
+Rß║Ñt cß║úm ╞ín, m├¼nh sß║╜ tham khß║úo th├¬m
+Th├ánh thß║¡t cß║úm ╞ín bß║ín
+Cß║úm ╞ín bß║ín
+ß╗¬m cß║úm ╞ín nha
+Cß║úm ╞ín bß║ín ─æ├ú phß║ún hß╗ôi nhanh ch├│ng
+Xin cß║úm ╞ín s├óu sß║»c
+Cß║úm ╞ín bß║ín ─æ├ú trß║ú lß╗¥i c├óu hß╗Åi cß╗ºa m├¼nh
+Xin cß║úm ╞ín v├¼ c├óu trß║ú lß╗¥i ─æß║ºy ─æß╗º
+Cß║úm ╞ín bß║ín ─æ├ú cho v├¡ dß╗Ñ minh hß╗ìa
+V├óng, xin cß║úm ╞ín
+ß╗¬ cß║úm ╞ín bß║ín nh├⌐
+Cß║úm ╞ín nhiß╗üu
+Xin cß║úm ╞ín bß║ín ─æ├ú giß║úi th├¡ch r├╡ r├áng
+Dß║í cß║úm ╞ín bß║ín ß║í
+V├┤ c├╣ng cß║úm ╞ín
+Thß║¡t sß╗▒ biß║┐t ╞ín bß║ín
+Cß║úm ╞ín bß║ín ─æ├ú cho m├¼nh th├¬m t├ái liß╗çu
+Rß╗ôi, cß║úm ╞ín nhiß╗üu nha
+Cß║úm ╞ín bß║ín, m├¼nh sß║╜ thß╗¡ ngay
+Rß║Ñt cß║úm ╞ín, m├¼nh sß║╜ l├ám theo h╞░ß╗¢ng dß║½n
+Cß║úm ╞ín bß║ín ─æ├ú hß╗ù trß╗ú m├¼nh ho├án tß║Ñt thao t├íc
+Xin gß╗¡i lß╗¥i cß║úm ╞ín
+  Kß║┐t quß║ú: SAI
+
+Γ£ô C├óu hß╗Åi 26/34:
+  C├óu hß╗Åi test: Hello, t├┤i muß╗æn hß╗Åi vß╗ü dß╗ïch vß╗Ñ
+  Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu ch├áo hß╗Åi
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cha╠Ço ho╠ëi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 5.24%
+  C├óu hß╗Åi khß╗¢p: Ch├áo bß║ín
+Ch├áo Chatbot
+Xin ch├áo
+Xin ch├áo, t├┤i cß║ºn trß╗ú gi├║p
+Ch├áo support
+Ch├áo buß╗òi tß╗æi
+Ch├áo, bß║ín c├│ thß╗â h╞░ß╗¢ng dß║½n m├¼nh kh├┤ng?
+Hello
+Xin ch├áo, t├┤i lß║ºn ─æß║ºu sß╗¡ dß╗Ñng chatbot
+Ch├áo Sacombank
+Ch├áo bß║ín, m├¼nh cß║ºn trß╗ú gi├║p
+Ch├áo buß╗òi s├íng
+Xin ch├áo, t├┤i muß╗æn bß║»t ─æß║ºu
+Ch├áo bß║ín, t├┤i c├│ mß╗Öt sß╗æ c├óu hß╗Åi
+Ch├áo ng├ón h├áng sß╗æ
+Ch├áo buß╗òi chiß╗üu
+Cha╠Ço
+Xin ch├áo, m├¼nh muß╗æn hß╗Åi ch├║t
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ù C├óu hß╗Åi 27/34:
+  C├óu hß╗Åi test: Cß║úm ╞ín bß║ín ─æ├ú hß╗ù trß╗ú!
+  Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu cß║úm ╞ín
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cha╠Ço ho╠ëi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.83%
+  C├óu hß╗Åi khß╗¢p: Ch├áo bß║ín
+Ch├áo Chatbot
+Xin ch├áo
+Xin ch├áo, t├┤i cß║ºn trß╗ú gi├║p
+Ch├áo support
+Ch├áo buß╗òi tß╗æi
+Ch├áo, bß║ín c├│ thß╗â h╞░ß╗¢ng dß║½n m├¼nh kh├┤ng?
+Hello
+Xin ch├áo, t├┤i lß║ºn ─æß║ºu sß╗¡ dß╗Ñng chatbot
+Ch├áo Sacombank
+Ch├áo bß║ín, m├¼nh cß║ºn trß╗ú gi├║p
+Ch├áo buß╗òi s├íng
+Xin ch├áo, t├┤i muß╗æn bß║»t ─æß║ºu
+Ch├áo bß║ín, t├┤i c├│ mß╗Öt sß╗æ c├óu hß╗Åi
+Ch├áo ng├ón h├áng sß╗æ
+Ch├áo buß╗òi chiß╗üu
+Cha╠Ço
+Xin ch├áo, m├¼nh muß╗æn hß╗Åi ch├║t
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 28/34:
+  C├óu hß╗Åi test: Thanks nhiß╗üu nh├⌐
+  Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu cß║úm ╞ín
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.22%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ô C├óu hß╗Åi 29/34:
+  C├óu hß╗Åi test: App rß║Ñt tuyß╗çt vß╗¥i!
+  Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu khen
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu khen
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 2.67%
+  C├óu hß╗Åi khß╗¢p: Bß║ín hß╗ù trß╗ú m├¼nh rß║Ñt chuß║⌐n x├íc
+C├ích hß╗ù trß╗ú cß╗ºa bß║ín rß║Ñt chu ─æ├ío
+Bß║ín ─æ╞░a ra th├┤ng tin rß║Ñt ch├¡nh x├íc
+Bß║ín lu├┤n giß║úi th├¡ch rß║Ñt r├╡ r├áng
+Bß║ín lu├┤n phß║ún hß╗ôi ch├¡nh x├íc
+C├ích trß║ú lß╗¥i cß╗ºa bß║ín rß║Ñt thuyß║┐t phß╗Ñc
+Bß║ín lu├┤n ─æ╞░a ra th├┤ng tin hß╗úp l├╜
+M├¼nh thß║¡t sß╗▒ ─æ├ính gi├í cao khß║ú n─âng cß╗ºa bß║ín
+AI phß║ún hß╗ôi cß╗▒c kß╗│ nhanh ch├│ng
+Bß║ín giß║úi th├¡ch r├╡ ─æß║┐n tß╗½ng b╞░ß╗¢c
+M├¼nh thß║Ñy bß║ín cß╗▒c kß╗│ th├┤ng minh
+Bß║ín xß╗¡ l├╜ vß║Ñn ─æß╗ü qu├í chuß║⌐n x├íc
+C├ích bß║ín h╞░ß╗¢ng dß║½n rß║Ñt cß╗Ñ thß╗â
+Bß║ín lu├┤n khiß║┐n m├¼nh y├¬n t├óm khi hß╗Åi
+Bß║ín giß║úi ─æ├íp thß║»c mß║»c rß║Ñt chi tiß║┐t
+C├ích bß║ín hß╗ù trß╗ú rß║Ñt chuy├¬n nghiß╗çp
+M├¼nh rß║Ñt an t├óm khi c├│ bß║ín hß╗ù trß╗ú
+Bß║ín gi├║p m├¼nh th├ío gß╗í kh├│ kh─ân rß║Ñt nhanh
+Bß║ín rß║Ñt tuyß╗çt vß╗¥i khi hß╗ù trß╗ú m├¼nh
+AI n├áy rß║Ñt th├┤ng minh v├á hß╗»u ├¡ch
+Bß║ín ─æ╞░a ra giß║úi ph├íp rß║Ñt hß╗úp l├╜
+Bß║ín thß║¡t sß╗▒ rß║Ñt th├┤ng minh v├á hß╗»u ├¡ch
+M├¼nh thß║Ñy bß║ín l├ám viß╗çc rß║Ñt chuy├¬n nghiß╗çp
+M├¼nh ─æ├ính gi├í cao khß║ú n─âng ph├ón t├¡ch cß╗ºa bß║ín
+Bß║ín lu├┤n l├ám m├¼nh bß║Ñt ngß╗¥ v├¼ sß╗▒ ch├¡nh x├íc
+Bß║ín ─æ╞░a ra th├┤ng tin cß╗▒c kß╗│ hß╗»u ├¡ch
+Bß║ín l├ám m├¼nh cß║úm thß║Ñy ─æ╞░ß╗úc hß╗ù trß╗ú tß╗æt
+Bß║ín thß║¡t sß╗▒ l├ám viß╗çc qu├í tß╗æt
+Bß║ín ─æ╞░a ra v├¡ dß╗Ñ minh hß╗ìa rß║Ñt dß╗à hiß╗âu
+Bß║ín hß╗ù trß╗ú qu├í nhanh
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ù C├óu hß╗Åi 30/34:
+  C├óu hß╗Åi test: Dß╗ïch vß╗Ñ qu├í tß╗æt
+  Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu khen
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu ch├¬
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 2.38%
+  C├óu hß╗Åi khß╗¢p: Bß║ín trß║ú lß╗¥i thiß║┐u ch├¡nh x├íc
+Bß║ín ch╞░a l├ám r├╡ vß║Ñn ─æß╗ü
+Bß║ín giß║úi th├¡ch ch╞░a r├╡ r├áng
+Bß║ín ch╞░a giß║úi th├¡ch kß╗╣ c├áng
+Th├┤ng tin bß║ín ─æ╞░a ra ch╞░a ─æß╗º thuyß║┐t phß╗Ñc
+C├óu trß║ú lß╗¥i n├áy kh├┤ng gi├║p ─æ╞░ß╗úc g├¼
+M├¼nh thß║Ñy bß║ín thiß║┐u chi tiß║┐t
+C├óu trß║ú lß╗¥i n├áy c├▓n qu├í chung
+Bß║ín ch╞░a cß║⌐n thß║¡n trong c├óu trß║ú lß╗¥i
+Bß║ín l├ám m├¼nh mß║Ñt nhiß╗üu thß╗¥i gian
+C├óu trß║ú lß╗¥i n├áy qu├í chung chung
+Bß║ín ch╞░a l├ám r├╡ ├╜ ngh─⌐a c├óu hß╗Åi
+Tß╗ç vl
+Chß║ú hß╗»u ├¡ch g├¼
+Bß║ín trß║ú lß╗¥i kh├┤ng l├ám m├¼nh y├¬n t├óm
+Bß║ín ch╞░a hß╗ù trß╗ú m├¼nh tß╗æt
+Bß║ín ch╞░a gi├║p m├¼nh th├ío gß╗í kh├│ kh─ân
+Th├┤ng tin bß║ín ─æ╞░a ra ch╞░a ─æ├íng tin
+Bß║ín ch╞░a giß║úi quyß║┐t ─æ╞░ß╗úc vß║Ñn ─æß╗ü
+Bß║ín ch╞░a tß║¡p trung v├áo trß╗ìng t├óm c├óu hß╗Åi
+Bß║ín phß║ún hß╗ôi chß║¡m qu├í
+C├óu trß║ú lß╗¥i n├áy thiß║┐u sß╗▒ r├╡ r├áng
+Bß║ín hß╗ù trß╗ú ch╞░a tß║¡n t├óm
+Bß║ín ch╞░a hiß╗âu ─æ├║ng c├óu hß╗Åi
+Bß║ín ch╞░a ch├║ ├╜ ─æß║┐n c├óu hß╗Åi cß╗ºa m├¼nh
+Bß║ín ch╞░a hß╗ù trß╗ú ─æ├║ng l├║c cß║ºn thiß║┐t
+C├ích giß║úi th├¡ch cß╗ºa bß║ín qu├í v├▓ng vo
+Bß║ín ch╞░a cß║⌐n thß║¡n trong trß║ú lß╗¥i
+Bß║ín ch╞░a tß║¡p trung v├áo ├╜ ch├¡nh
+Bß║ín ch╞░a ─æ╞░a ra giß║úi ph├íp hß╗úp l├╜
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 31/34:
+  C├óu hß╗Åi test: Tß║ím biß╗çt nh├⌐!
+  Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu ch├áo
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu tß║ím biß╗çt
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 2.76%
+  C├óu hß╗Åi khß╗¢p: Tß║ím biß╗çt AI, cß║úm ╞ín nhiß╗üu nh├⌐
+Tß║ím biß╗çt bß║ín AI, ch├║c bß║ín vui vß║╗
+Hß║╣n gß║╖p lß║íi AI sau, tß║ím biß╗çt
+Tß║ím biß╗çt nh├⌐, hß║╣n sß╗¢m gß║╖p lß║íi AI
+Tß║ím biß╗çt bß║ín AI, ch├║c bß║ín an l├ánh
+Bye bye bß║ín, ch├║c mß╗Öt ng├áy may mß║»n
+M├¼nh nghß╗ë ng╞íi, ch├áo bß║ín nh├⌐
+M├¼nh tß║»t ─æ├óy, ch├áo bß║ín nh├⌐
+Cß║úm ╞ín nhiß╗üu, ch├áo AI nh├⌐
+Bye bye bß║ín
+M├¼nh nghß╗ë ─æ├óy, tß║ím biß╗çt bß║ín
+Ch├áo trß╗ú l├╜ nha
+Ch├áo bß║ín nh├⌐, hß║╣n h├┤m kh├íc
+Ch├áo bß║ín, hß║╣n mai tr├▓ chuyß╗çn tiß║┐p
+Tß║ím biß╗çt AI, h├┤m kh├íc m├¼nh n├│i tiß║┐p
+Ch├áo bß║ín, h├┤m kh├íc tr├▓ chuyß╗çn tiß║┐p
+Bye, h├┤m kh├íc n├│i chuyß╗çn tiß║┐p
+Ch├áo bß║ín, hß║╣n gß║╖p sau nh├⌐
+Bye, cß║úm ╞ín nhiß╗üu
+Ch├áo bß║ín, h├┤m nay vß║¡y l├á ─æß╗º
+Bye bye nha
+H├┤m nay vß║¡y th├┤i, tß║ím biß╗çt bß║ín
+Ch├áo bß║ín, hß║╣n lß║ºn tß╗¢i nha
+Tß║ím biß╗çt, hß║╣n lß║ºn tß╗¢i tr├▓ chuyß╗çn tiß║┐p
+Tß║ím biß╗çt AI, hß║╣n buß╗òi kh├íc
+Ch├áo bß║ín, mong lß║ºn sau gß║╖p lß║íi
+M├¼nh log out ─æ├óy, ch├áo nh├⌐
+Tß║ím biß╗çt AI, hß║╣n buß╗òi tr├▓ chuyß╗çn kh├íc
+Ch├áo AI, m├¼nh kß║┐t th├║c ß╗ƒ ─æ├óy
+Tß║ím biß╗çt bß║ín AI, mong gß║╖p lß║íi sß╗¢m
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 32/34:
+  C├óu hß╗Åi test: Bye bye
+  Intent mong ─æß╗úi: Ch├áo hß╗Åi | C├óu ch├áo
+  Intent dß╗▒ ─æo├ín: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Xem danh s├ích c╞í hß╗Öi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 1.72%
+  C├óu hß╗Åi khß╗¢p: Mß╗ƒ danh s├ích c╞í hß╗Öi ngay cho t├┤i.
+Cho t├┤i v├áo trang quß║ún l├╜ c╞í hß╗Öi b├ín h├áng.
+Truy cß║¡p cho t├┤i danh s├ích c╞í hß╗Öi
+Truy cß║¡p mß╗Ñc c╞í hß╗Öi kinh doanh tr├¬n app.
+Hiß╗ân thß╗ï danh s├ích c╞í hß╗Öi cß╗ºa t├┤i.
+V├áo menu "C╞í hß╗Öi b├ín h├áng".
+Mß╗ƒ ngay danh mß╗Ñc c╞í hß╗Öi ─æang quß║ún l├╜.
+Cho t├┤i ─æi tß╗¢i m├án h├¼nh pipeline c╞í hß╗Öi.
+Mß╗ƒ trang tß╗òng hß╗úp c├íc c╞í hß╗Öi kinh doanh.
+Truy cß║¡p nhanh v├áo phß║ºn danh s├ích c╞í hß╗Öi tiß╗üm n─âng.
+Dß║½n t├┤i ─æß║┐n mß╗Ñc hiß╗ân thß╗ï to├án bß╗Ö c╞í hß╗Öi.
+Mß╗ƒ t├¡nh n─âng tra cß╗⌐u c╞í hß╗Öi b├ín h├áng.
+V├áo trang quß║ún l├╜ c╞í hß╗Öi ngay l├║c n├áy.
+Cho t├┤i xem danh s├ích c╞í hß╗Öi mß╗¢i cß║¡p nhß║¡t.
+Mß╗ƒ danh s├ích c├íc c╞í hß╗Öi theo sß║ún phß║⌐m.
+─Éi tß╗¢i m├án h├¼nh theo d├╡i c╞í hß╗Öi b├ín h├áng.
+V├áo trang danh s├ích c╞í hß╗Öi nh├ón vi├¬n phß╗Ñ tr├ích.
+Cho t├┤i truy cß║¡p nhanh v├áo menu c╞í hß╗Öi.
+Mß╗ƒ danh s├ích c├íc c╞í hß╗Öi ─æang mß╗ƒ cß╗ºa t├┤i.
+─Éiß╗üu h╞░ß╗¢ng ─æß║┐n trang hiß╗ân thß╗ï pipeline b├ín h├áng.
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 33/34:
+  C├óu hß╗Åi test: Cho t├┤i biß║┐t ch├¡nh s├ích vay ti├¬u d├╣ng
+  Intent mong ─æß╗úi: DOCUMENTS | Ch├¡nh s├ích vay
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 6.98%
+  C├óu hß╗Åi khß╗¢p: thanh to├ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H╞░ß╗¢ng dß║½n t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+L├ám sao ─æß╗â ho├án th├ánh h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+H├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh, h╞░ß╗¢ng dß║½n cho t├┤i
+H├úy chß╗ë t├┤i c├ích thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+
+  Kß║┐t quß║ú: SAI
+
+Γ£ù C├óu hß╗Åi 34/34:
+  C├óu hß╗Åi test: Xin hß╗Åi vß╗ü c├íc ─æiß╗üu khoß║ún vay vß╗æn
+  Intent mong ─æß╗úi: DOCUMENTS | Ch├¡nh s├ích vay
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cß║úm ╞ín
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.35%
+  C├óu hß╗Åi khß╗¢p: Cß║úm ╞ín bß║ín ─æ├ú h╞░ß╗¢ng dß║½n chi tiß║┐t
+M├¼nh rß║Ñt biß║┐t ╞ín sß╗▒ gi├║p ─æß╗í cß╗ºa bß║ín
+Xin cß║úm ╞ín bß║ín ─æ├ú cung cß║Ñp h╞░ß╗¢ng dß║½n
+Cß║úm ╞ín v├¼ ─æ├ú cung cß║Ñp th├┤ng tin chi tiß║┐t
+Xin cß║úm ╞ín ch├ón th├ánh
+Rß║Ñt cß║úm ╞ín bß║ín ─æ├ú cß║¡p nhß║¡t th├┤ng tin
+Rß║Ñt cß║úm ╞ín v├¼ ─æ├ú giß║úi th├¡ch kß╗╣
+Cß║úm ╞ín nhiß╗üu, m├¼nh sß║╜ thß╗¡ nghiß╗çm ngay
+Rß║Ñt cß║úm ╞ín, m├¼nh sß║╜ tham khß║úo th├¬m
+Th├ánh thß║¡t cß║úm ╞ín bß║ín
+Cß║úm ╞ín bß║ín
+ß╗¬m cß║úm ╞ín nha
+Cß║úm ╞ín bß║ín ─æ├ú phß║ún hß╗ôi nhanh ch├│ng
+Xin cß║úm ╞ín s├óu sß║»c
+Cß║úm ╞ín bß║ín ─æ├ú trß║ú lß╗¥i c├óu hß╗Åi cß╗ºa m├¼nh
+Xin cß║úm ╞ín v├¼ c├óu trß║ú lß╗¥i ─æß║ºy ─æß╗º
+Cß║úm ╞ín bß║ín ─æ├ú cho v├¡ dß╗Ñ minh hß╗ìa
+V├óng, xin cß║úm ╞ín
+ß╗¬ cß║úm ╞ín bß║ín nh├⌐
+Cß║úm ╞ín nhiß╗üu
+Xin cß║úm ╞ín bß║ín ─æ├ú giß║úi th├¡ch r├╡ r├áng
+Dß║í cß║úm ╞ín bß║ín ß║í
+V├┤ c├╣ng cß║úm ╞ín
+Thß║¡t sß╗▒ biß║┐t ╞ín bß║ín
+Cß║úm ╞ín bß║ín ─æ├ú cho m├¼nh th├¬m t├ái liß╗çu
+Rß╗ôi, cß║úm ╞ín nhiß╗üu nha
+Cß║úm ╞ín bß║ín, m├¼nh sß║╜ thß╗¡ ngay
+Rß║Ñt cß║úm ╞ín, m├¼nh sß║╜ l├ám theo h╞░ß╗¢ng dß║½n
+Cß║úm ╞ín bß║ín ─æ├ú hß╗ù trß╗ú m├¼nh ho├án tß║Ñt thao t├íc
+Xin gß╗¡i lß╗¥i cß║úm ╞ín
+  Kß║┐t quß║ú: SAI
+
+================================================================================
+Tß╗öNG Kß║╛T
+================================================================================
+Tß╗òng sß╗æ c├óu hß╗Åi: 34
+Sß╗æ c├óu ─æ├║ng: 11
+Sß╗æ c├óu sai: 23
+─Éß╗ÿ CH├ìNH X├üC: 32.35%
+================================================================================
+
+Γ£ô ─É├ú l╞░u kß║┐t quß║ú v├áo: test_results_detailed.json
+
+================================================================================
+PH├éN T├ìCH C├üC C├éU TRß║ó Lß╗£I SAI
+================================================================================
+
+Lß╗ùi 1:
+  C├óu hß╗Åi: H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün nhanh 24/7
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.49%
+
+Lß╗ùi 2:
+  C├óu hß╗Åi: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün tß╗½ app n├áy sang ng├ón h├áng kh├íc?
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 8.65%
+
+Lß╗ùi 3:
+  C├óu hß╗Åi: H╞░ß╗¢ng dß║½n m├¼nh gß╗¡i tiß╗ün bß║▒ng d├úy sß╗æ in tr├¬n mß║╖t tr╞░ß╗¢c thß║╗
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.07%
+
+Lß╗ùi 4:
+  C├óu hß╗Åi: L├ám sao ─æß╗â thanh to├ín h├│a ─æ╞ín tiß╗ün ─æiß╗çn?
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín ─æiß╗çn
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 8.43%
+
+Lß╗ùi 5:
+  C├óu hß╗Åi: H╞░ß╗¢ng dß║½n c├ích ─æ├│ng tiß╗ün ─æiß╗çn qua app
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín ─æiß╗çn
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cha╠Ço ho╠ëi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 8.23%
+
+Lß╗ùi 6:
+  C├óu hß╗Åi: H╞░ß╗¢ng dß║½n m├¼nh ─æ├│ng tiß╗ün n╞░ß╗¢c qua ß╗⌐ng dß╗Ñng
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cha╠Ço ho╠ëi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.66%
+
+Lß╗ùi 7:
+  C├óu hß╗Åi: Tß║íi sao t├┤i chuyß╗ân khoß║ún bß╗ï b├ío lß╗ùi?
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n lß╗ùi giao dß╗ïch
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 7.78%
+
+Lß╗ùi 8:
+  C├óu hß╗Åi: H╞░ß╗¢ng dß║½n ─æ─âng k├╜ khoß║ún vay thß║┐ chß║Ñp
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n ─É─âng k├╜ vay thß║┐ chß║Ñp
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 9.34%
+
+Lß╗ùi 9:
+  C├óu hß╗Åi: L├ám thß║┐ n├áo ─æß╗â xin vay c├│ t├ái sß║ún thß║┐ chß║Ñp?
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n ─É─âng k├╜ vay thß║┐ chß║Ñp
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 6.06%
+
+Lß╗ùi 10:
+  C├óu hß╗Åi: C├ích tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm ├┤ t├┤
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+  Intent dß╗▒ ─æo├ín: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 6.21%
+
+Lß╗ùi 11:
+  C├óu hß╗Åi: H╞░ß╗¢ng dß║½n l├ám hß╗úp ─æß╗ông bß║úo hiß╗âm xe h╞íi
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 11.58%
+
+Lß╗ùi 12:
+  C├óu hß╗Åi: L├ám thß║┐ n├áo ─æß╗â mß╗ƒ t├ái khoß║ún c├í nh├ón?
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ t├ái khoß║ún c├í nh├ón
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.93%
+
+Lß╗ùi 13:
+  C├óu hß╗Åi: H╞░ß╗¢ng dß║½n tß║ío t├ái khoß║ún mß╗¢i cho c├í nh├ón
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ t├ái khoß║ún c├í nh├ón
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 10.77%
+
+Lß╗ùi 14:
+  C├óu hß╗Åi: C├ích mß╗ƒ sß╗ò tiß║┐t kiß╗çm trß╗▒c tuyß║┐n
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß╗ün gß╗¡i c├│ kß╗│ hß║ín trß╗▒c tuyß║┐n
+  Intent dß╗▒ ─æo├ín: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Thanh to├ín h├│a ─æ╞ín bß║úo hiß╗âm
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.74%
+
+Lß╗ùi 15:
+  C├óu hß╗Åi: H╞░ß╗¢ng dß║½n gß╗¡i tiß║┐t kiß╗çm online
+  Intent ─æ├║ng: H╞░ß╗¢ng dß║½n | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß╗ün gß╗¡i c├│ kß╗│ hß║ín trß╗▒c tuyß║┐n
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 9.56%
+
+Lß╗ùi 16:
+  C├óu hß╗Åi: Xin ch├áo!
+  Intent ─æ├║ng: Ch├áo hß╗Åi | C├óu ch├áo hß╗Åi
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cß║úm ╞ín
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 1.88%
+
+Lß╗ùi 17:
+  C├óu hß╗Åi: Cß║úm ╞ín bß║ín ─æ├ú hß╗ù trß╗ú!
+  Intent ─æ├║ng: Ch├áo hß╗Åi | C├óu cß║úm ╞ín
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cha╠Ço ho╠ëi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.83%
+
+Lß╗ùi 18:
+  C├óu hß╗Åi: Thanks nhiß╗üu nh├⌐
+  Intent ─æ├║ng: Ch├áo hß╗Åi | C├óu cß║úm ╞ín
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.22%
+
+Lß╗ùi 19:
+  C├óu hß╗Åi: Dß╗ïch vß╗Ñ qu├í tß╗æt
+  Intent ─æ├║ng: Ch├áo hß╗Åi | C├óu khen
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu ch├¬
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 2.38%
+
+Lß╗ùi 20:
+  C├óu hß╗Åi: Tß║ím biß╗çt nh├⌐!
+  Intent ─æ├║ng: Ch├áo hß╗Åi | C├óu ch├áo
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu tß║ím biß╗çt
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 2.76%
+
+Lß╗ùi 21:
+  C├óu hß╗Åi: Bye bye
+  Intent ─æ├║ng: Ch├áo hß╗Åi | C├óu ch├áo
+  Intent dß╗▒ ─æo├ín: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Xem danh s├ích c╞í hß╗Öi
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 1.72%
+
+Lß╗ùi 22:
+  C├óu hß╗Åi: Cho t├┤i biß║┐t ch├¡nh s├ích vay ti├¬u d├╣ng
+  Intent ─æ├║ng: DOCUMENTS | Ch├¡nh s├ích vay
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 6.98%
+
+Lß╗ùi 23:
+  C├óu hß╗Åi: Xin hß╗Åi vß╗ü c├íc ─æiß╗üu khoß║ún vay vß╗æn
+  Intent ─æ├║ng: DOCUMENTS | Ch├¡nh s├ích vay
+  Intent dß╗▒ ─æo├ín: Cha╠Ço ho╠ëi | C├óu cß║úm ╞ín
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 4.35%
+
+================================================================================
+HO├ÇN Tß║ñT
+================================================================================
+Γ£ô Kß║┐t quß║ú chi tiß║┐t ─æ├ú ─æ╞░ß╗úc l╞░u v├áo: test_results_detailed.json
+Γ£ô ─Éß╗Ö ch├¡nh x├íc tß╗òng thß╗â: 32.35%
+================================================================================
+

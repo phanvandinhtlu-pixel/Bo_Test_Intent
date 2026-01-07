@@ -1,0 +1,281 @@
+{
+  "accuracy": 32.35294117647059,
+  "total": 34,
+  "correct": 11,
+  "incorrect": 23,
+  "details": [
+    {
+      "test_question": "Làm thế nào để chuyển tiền cho người dùng cùng ngân hàng mình?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn chuyển tiền trong ngân hàng",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn chuyển tiền trong ngân hàng",
+      "similarity": 0.10273405136702568,
+      "is_correct": true,
+      "matched_question": "Làm thế nào để chuyển tiền cho người dùng cùng ngân hàng mình?\nCách chuyển khoản nội bộ trên app như thế nào?\nHướng dẫn tôi các bước gửi tiền cho tài khoản cùng hệ thống.\nTôi muốn biết cách chuyển tiền cho một người cũng dùng ngân hàng này.\nCác bước thực hiện chuyển khoản cùng bank là gì?\nChỉ tôi cách bắn tiền cho bạn tôi dùng cùng app ngân hàng này với.\nQuy trình chuyển khoản nội bộ nhanh nhất hiện nay.\nChuyển khoản trong cùng ngân hàng thì làm ở mục nào?\nTôi muốn xem hướng dẫn chuyển tiền cho người cùng hệ thống ngân hàng.\nLàm sao để thực hiện một giao dịch chuyển tiền nội bộ?\nCách chọn người thụ hưởng có cùng ngân hàng với mình.\nHướng dẫn thao tác chuyển khoản cùng bank trên điện thoại.\nCho hỏi mục chuyển tiền nội bộ nằm ở đâu trong ứng dụng?\nMuốn gửi tiền cho người cùng bank thì bấm vào phần nào?\nCác bước để chuyển khoản cho tài khoản cùng ngân hàng.\nHướng dẫn chi tiết cách ck nội bộ.\nCách chuyển tiền cho tài khoản cùng hệ thống qua số điện thoại.\nTôi cần tìm hiểu về tính năng chuyển khoản trong cùng ngân hàng.\nLàm thế nào để chuyển tiền cho người cùng dùng tài khoản tại đây?\nHướng dẫn cách quét mã QR để chuyển tiền nội bộ."
+    },
+    {
+      "test_question": "Cách chuyển khoản nội bộ trên app như thế nào?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn chuyển tiền trong ngân hàng",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn chuyển tiền trong ngân hàng",
+      "similarity": 0.07724601175482787,
+      "is_correct": true,
+      "matched_question": "Làm thế nào để chuyển tiền cho người dùng cùng ngân hàng mình?\nCách chuyển khoản nội bộ trên app như thế nào?\nHướng dẫn tôi các bước gửi tiền cho tài khoản cùng hệ thống.\nTôi muốn biết cách chuyển tiền cho một người cũng dùng ngân hàng này.\nCác bước thực hiện chuyển khoản cùng bank là gì?\nChỉ tôi cách bắn tiền cho bạn tôi dùng cùng app ngân hàng này với.\nQuy trình chuyển khoản nội bộ nhanh nhất hiện nay.\nChuyển khoản trong cùng ngân hàng thì làm ở mục nào?\nTôi muốn xem hướng dẫn chuyển tiền cho người cùng hệ thống ngân hàng.\nLàm sao để thực hiện một giao dịch chuyển tiền nội bộ?\nCách chọn người thụ hưởng có cùng ngân hàng với mình.\nHướng dẫn thao tác chuyển khoản cùng bank trên điện thoại.\nCho hỏi mục chuyển tiền nội bộ nằm ở đâu trong ứng dụng?\nMuốn gửi tiền cho người cùng bank thì bấm vào phần nào?\nCác bước để chuyển khoản cho tài khoản cùng ngân hàng.\nHướng dẫn chi tiết cách ck nội bộ.\nCách chuyển tiền cho tài khoản cùng hệ thống qua số điện thoại.\nTôi cần tìm hiểu về tính năng chuyển khoản trong cùng ngân hàng.\nLàm thế nào để chuyển tiền cho người cùng dùng tài khoản tại đây?\nHướng dẫn cách quét mã QR để chuyển tiền nội bộ."
+    },
+    {
+      "test_question": "Cách chuyển khoản Napas trên ứng dụng này như thế nào?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Napas",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Napas",
+      "similarity": 0.08667736757624397,
+      "is_correct": true,
+      "matched_question": "Cách chuyển khoản Napas trên ứng dụng này như thế nào?\nHướng dẫn mình các bước chuyển tiền nhanh 24/7.\nLàm sao để dùng dịch vụ Napas để gửi tiền sang ngân hàng khác?\nQuy trình thực hiện một giao dịch Napas nhận tiền ngay.\nCho mình hỏi cách chuyển khoản liên ngân hàng nhanh qua Napas.\nChuyển tiền Napas là gì và làm thế nào để thực hiện?\nCác bước để bắn tiền tức thì qua cổng Napas.\nHướng dẫn chuyển khoản nhanh đến số tài khoản bằng Napas.\nCách dùng Napas để chuyển tiền đến số thẻ ngân hàng khác.\nTại sao tôi nên chọn chuyển tiền Napas và cách dùng ra sao?\nApp chỉ tôi cách dùng Napas để gửi tiền nhận ngay với.\nCác bước xác thực khi thực hiện chuyển tiền qua hệ thống Napas.\nChuyển tiền 24/7 qua Napas thực hiện ở mục nào trong app?\nTôi muốn chuyển tiền cho bạn nhận được luôn, chỉ tôi cách làm Napas.\nHướng dẫn nạp hoặc chuyển tiền thông qua cổng thanh toán Napas.\nCách tìm ngân hàng thụ hưởng trong danh sách chuyển tiền Napas.\nNếu muốn chuyển khoản nhanh trong ngày lễ thì dùng Napas thế nào?\nLàm sao để biết một giao dịch có hỗ trợ chuyển tiền nhanh Napas hay không?\nCác lưu ý quan trọng khi sử dụng tính năng chuyển tiền Napas.\nHướng dẫn quét mã VietQR để chuyển tiền nhanh qua Napas."
+    },
+    {
+      "test_question": "Hướng dẫn mình các bước chuyển tiền nhanh 24/7",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Napas",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.10486891385767791,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Cách thực hiện chuyển tiền qua hệ thống Citad như thế nào?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Citad",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Citad",
+      "similarity": 0.08950617283950617,
+      "is_correct": true,
+      "matched_question": "Cách thực hiện chuyển tiền qua hệ thống Citad như thế nào?\nHướng dẫn tôi các bước chuyển tiền thường liên ngân hàng.\nLàm sao để chuyển tiền Citad cho các giao dịch giá trị lớn?\nQuy trình gửi tiền qua kênh Citad của Ngân hàng Nhà nước.\nChuyển tiền Citad mất bao lâu và cách thực hiện ra sao?\nHướng dẫn chuyển khoản liên ngân hàng không phải chuyển nhanh 24/7.\nTôi muốn biết cách lập lệnh chuyển tiền thường trên ứng dụng.\nCác bước điền thông tin khi chuyển tiền qua hệ thống Citad.\nCách chọn chi nhánh ngân hàng khi thực hiện chuyển tiền Citad.\nTại sao giao dịch lớn nên dùng Citad và cách làm như thế nào?\nHướng dẫn tôi cách chuyển khoản chậm sang ngân hàng khác.\nCác quy định về thời gian khi chuyển tiền qua kênh Citad.\nLàm thế nào để thực hiện chuyển tiền liên ngân hàng trong giờ hành chính?\nTôi cần gửi một số tiền rất lớn, hãy hướng dẫn tôi dùng Citad.\nCách kiểm tra trạng thái lệnh chuyển tiền Citad đã đi chưa.\nHướng dẫn tra cứu chi tiết giao dịch chuyển tiền qua Citad.\nCác thông tin bắt buộc khi thực hiện chuyển tiền thường Citad là gì?\nLàm sao để thực hiện một giao dịch chuyển tiền không gấp qua Citad?\nHướng dẫn xử lý nếu chuyển tiền Citad quá 24h chưa nhận được.\nQuy trình xác nhận lệnh chuyển tiền Citad từ phía ngân hàng."
+    },
+    {
+      "test_question": "Làm sao để chuyển tiền Citad cho các giao dịch giá trị lớn?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Citad",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Citad",
+      "similarity": 0.09097918272937548,
+      "is_correct": true,
+      "matched_question": "Cách thực hiện chuyển tiền qua hệ thống Citad như thế nào?\nHướng dẫn tôi các bước chuyển tiền thường liên ngân hàng.\nLàm sao để chuyển tiền Citad cho các giao dịch giá trị lớn?\nQuy trình gửi tiền qua kênh Citad của Ngân hàng Nhà nước.\nChuyển tiền Citad mất bao lâu và cách thực hiện ra sao?\nHướng dẫn chuyển khoản liên ngân hàng không phải chuyển nhanh 24/7.\nTôi muốn biết cách lập lệnh chuyển tiền thường trên ứng dụng.\nCác bước điền thông tin khi chuyển tiền qua hệ thống Citad.\nCách chọn chi nhánh ngân hàng khi thực hiện chuyển tiền Citad.\nTại sao giao dịch lớn nên dùng Citad và cách làm như thế nào?\nHướng dẫn tôi cách chuyển khoản chậm sang ngân hàng khác.\nCác quy định về thời gian khi chuyển tiền qua kênh Citad.\nLàm thế nào để thực hiện chuyển tiền liên ngân hàng trong giờ hành chính?\nTôi cần gửi một số tiền rất lớn, hãy hướng dẫn tôi dùng Citad.\nCách kiểm tra trạng thái lệnh chuyển tiền Citad đã đi chưa.\nHướng dẫn tra cứu chi tiết giao dịch chuyển tiền qua Citad.\nCác thông tin bắt buộc khi thực hiện chuyển tiền thường Citad là gì?\nLàm sao để thực hiện một giao dịch chuyển tiền không gấp qua Citad?\nHướng dẫn xử lý nếu chuyển tiền Citad quá 24h chưa nhận được.\nQuy trình xác nhận lệnh chuyển tiền Citad từ phía ngân hàng."
+    },
+    {
+      "test_question": "Làm thế nào để chuyển tiền từ app này sang ngân hàng khác?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền đến Ngân hàng khác",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn chuyển tiền trong ngân hàng",
+      "similarity": 0.08645054031587697,
+      "is_correct": false,
+      "matched_question": "Làm thế nào để chuyển tiền cho người dùng cùng ngân hàng mình?\nCách chuyển khoản nội bộ trên app như thế nào?\nHướng dẫn tôi các bước gửi tiền cho tài khoản cùng hệ thống.\nTôi muốn biết cách chuyển tiền cho một người cũng dùng ngân hàng này.\nCác bước thực hiện chuyển khoản cùng bank là gì?\nChỉ tôi cách bắn tiền cho bạn tôi dùng cùng app ngân hàng này với.\nQuy trình chuyển khoản nội bộ nhanh nhất hiện nay.\nChuyển khoản trong cùng ngân hàng thì làm ở mục nào?\nTôi muốn xem hướng dẫn chuyển tiền cho người cùng hệ thống ngân hàng.\nLàm sao để thực hiện một giao dịch chuyển tiền nội bộ?\nCách chọn người thụ hưởng có cùng ngân hàng với mình.\nHướng dẫn thao tác chuyển khoản cùng bank trên điện thoại.\nCho hỏi mục chuyển tiền nội bộ nằm ở đâu trong ứng dụng?\nMuốn gửi tiền cho người cùng bank thì bấm vào phần nào?\nCác bước để chuyển khoản cho tài khoản cùng ngân hàng.\nHướng dẫn chi tiết cách ck nội bộ.\nCách chuyển tiền cho tài khoản cùng hệ thống qua số điện thoại.\nTôi cần tìm hiểu về tính năng chuyển khoản trong cùng ngân hàng.\nLàm thế nào để chuyển tiền cho người cùng dùng tài khoản tại đây?\nHướng dẫn cách quét mã QR để chuyển tiền nội bộ."
+    },
+    {
+      "test_question": "Cách chuyển khoản cho một người không dùng chung ngân hàng với mình",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền đến Ngân hàng khác",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền đến Ngân hàng khác",
+      "similarity": 0.09781021897810219,
+      "is_correct": true,
+      "matched_question": "Làm thế nào để chuyển tiền từ app này sang ngân hàng khác?\nHướng dẫn mình các bước gửi tiền liên ngân hàng.\nCách chuyển khoản cho một người không dùng chung ngân hàng với mình.\nTôi muốn biết cách bắn tiền sang ngân hàng bạn.\nQuy trình thực hiện lệnh chuyển khoản ngoài hệ thống là gì?\nChỉ mình cách ck ngoại mạng trên ứng dụng này với.\nMuốn gửi tiền sang Vietcombank từ tài khoản này thì làm thế nào?\nCác thao tác cần thiết khi chuyển tiền không cùng bank.\nHướng dẫn cách chọn ngân hàng thụ hưởng trong danh sách khi chuyển khoản.\nLàm sao để nhập thông tin người nhận ở một ngân hàng khác?\nTôi muốn tìm hiểu về phí và hạn mức chuyển tiền sang ngân hàng khác.\nCách thực hiện một giao dịch chuyển tiền sang tài khoản tại ngân hàng đối tác.\nChuyển khoản liên ngân hàng thì mất bao lâu tiền mới tới nơi?\nHướng dẫn cách lưu mẫu người nhận ở ngân hàng khác để dùng cho lần sau.\nApp này có cho phép chuyển tiền sang tất cả các ngân hàng Việt Nam không?\nCách tìm tên ngân hàng thụ hưởng nhanh nhất trong mục chuyển tiền.\nTôi cần thực hiện một lệnh chuyển khoản ra ngoài hệ thống bank mình đang dùng.\nCác bước xác thực OTP khi gửi tiền cho người dùng bank ngoài là gì?\nHướng dẫn xử lý nếu không tìm thấy ngân hàng mình muốn chuyển tiền đến.\nCách kiểm tra trạng thái giao dịch khi chuyển tiền sang ngân hàng khác."
+    },
+    {
+      "test_question": "Cách chuyển khoản vào số thẻ ngân hàng như thế nào?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền đến số thẻ",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền đến số thẻ",
+      "similarity": 0.07768469154607768,
+      "is_correct": true,
+      "matched_question": "Cách chuyển khoản vào số thẻ ngân hàng như thế nào?\nHướng dẫn mình gửi tiền bằng dãy số in trên mặt trước thẻ.\nLàm sao để chuyển tiền khi chỉ có số thẻ mà không có số tài khoản?\nQuy trình thực hiện giao dịch chuyển tiền đến số thẻ ATM.\nTôi muốn biết cách nhập 16 số trên thẻ để gửi tiền.\nChỉ mình cách bắn tiền vào thẻ Visa hoặc Mastercard qua app với.\nMục chuyển tiền qua số thẻ nằm ở phần nào trong menu?\nCác bước thực hiện chuyển tiền nhanh đến số thẻ Napas.\nTại sao nên dùng số thẻ để chuyển tiền và cách dùng ra sao?\nCách phân biệt khi nào cần nhập số thẻ và khi nào nhập số tài khoản.\nTôi có số thẻ của bạn tôi, làm thế nào để gửi tiền cho họ trên app?\nHướng dẫn cách quét hoặc chụp mặt thẻ để lấy số thẻ chuyển tiền.\nCác lưu ý quan trọng để tránh nhập sai số thẻ khi giao dịch.\nLàm thế nào để biết ngân hàng của người nhận có hỗ trợ nhận tiền qua số thẻ không?\nHướng dẫn tra cứu tên người thụ hưởng tự động khi nhập số thẻ.\nChuyển tiền đến số thẻ có an toàn không và thực hiện các bước thế nào?\nCách lưu danh sách số thẻ người nhận thường xuyên.\nTôi muốn thực hiện một lệnh chuyển tiền dựa trên dãy số thẻ.\nLàm sao để biết dãy số mình đang có là số thẻ hay số tài khoản?\nHướng dẫn xử lý khi hệ thống báo lỗi \"Số thẻ không hợp lệ\" hoặc \"Thẻ không tồn tại\"."
+    },
+    {
+      "test_question": "Hướng dẫn mình gửi tiền bằng dãy số in trên mặt trước thẻ",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền đến số thẻ",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.10071942446043165,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Làm sao để thanh toán hóa đơn tiền điện?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn điện",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.0842911877394636,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Hướng dẫn cách đóng tiền điện qua app",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn điện",
+      "predicted_intent": "Chào hỏi | Câu chào hỏi",
+      "similarity": 0.08226221079691516,
+      "is_correct": false,
+      "matched_question": "Chào bạn\nChào Chatbot\nXin chào\nXin chào, tôi cần trợ giúp\nChào support\nChào buổi tối\nChào, bạn có thể hướng dẫn mình không?\nHello\nXin chào, tôi lần đầu sử dụng chatbot\nChào Sacombank\nChào bạn, mình cần trợ giúp\nChào buổi sáng\nXin chào, tôi muốn bắt đầu\nChào bạn, tôi có một số câu hỏi\nChào ngân hàng số\nChào buổi chiều\nChào\nXin chào, mình muốn hỏi chút"
+    },
+    {
+      "test_question": "Cách thanh toán hóa đơn tiền nước trên app?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn nước",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn nước",
+      "similarity": 0.07005253940455342,
+      "is_correct": true,
+      "matched_question": "Cách nộp tiền nước trên ứng dụng này như thế nào?\nHướng dẫn mình các bước thanh toán hóa đơn nước với.\nLàm sao để đóng tiền nước qua ngân hàng?\nQuy trình tra cứu hóa đơn nước trực tuyến là gì?\nCho mình xem hướng dẫn nộp tiền nước cho công ty cấp nước.\nCần thông tin gì để thanh toán tiền nước trên điện thoại?\nCác bước để cài đặt thanh toán tiền nước tự động hàng tháng là gì?\nTôi muốn tìm hiểu về chức năng đóng tiền nước của app.\nChỉ mình cách nhập mã khách hàng để trả tiền nước.\nTôi chưa biết cách nộp tiền nước, hệ thống chỉ tôi với.\nThủ tục thanh toán hóa đơn nước online gồm những gì?\nApp có hỗ trợ đóng tiền nước không và làm thế nào để dùng?\nTìm bài viết hướng dẫn nộp tiền nước nhanh nhất.\nCác bước chọn đơn vị cấp nước để trả tiền là gì?\nThanh toán tiền nước trên này có an toàn không và cách làm ra sao?\nLàm thế nào để biết mình đã nộp tiền nước thành công?\nHướng dẫn liên kết mã số khách hàng nước để tự động trích tiền.\nCho xin quy trình trả tiền nước qua số hợp đồng thủy cục.\nTôi muốn biết cách kiểm tra lịch sử nộp tiền nước.\nCần lưu ý gì khi đóng tiền nước qua tài khoản ngân hàng?"
+    },
+    {
+      "test_question": "Hướng dẫn mình đóng tiền nước qua ứng dụng",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn nước",
+      "predicted_intent": "Chào hỏi | Câu chào hỏi",
+      "similarity": 0.1065989847715736,
+      "is_correct": false,
+      "matched_question": "Chào bạn\nChào Chatbot\nXin chào\nXin chào, tôi cần trợ giúp\nChào support\nChào buổi tối\nChào, bạn có thể hướng dẫn mình không?\nHello\nXin chào, tôi lần đầu sử dụng chatbot\nChào Sacombank\nChào bạn, mình cần trợ giúp\nChào buổi sáng\nXin chào, tôi muốn bắt đầu\nChào bạn, tôi có một số câu hỏi\nChào ngân hàng số\nChào buổi chiều\nChào\nXin chào, mình muốn hỏi chút"
+    },
+    {
+      "test_question": "Tại sao tôi chuyển khoản bị báo lỗi?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn lỗi giao dịch",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.07782101167315175,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Giao dịch chuyển tiền không thành công thì phải làm sao?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn lỗi giao dịch",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn lỗi giao dịch",
+      "similarity": 0.09564474807856532,
+      "is_correct": true,
+      "matched_question": "Tại sao tôi chuyển khoản bị báo lỗi?\nGiao dịch chuyển tiền không thành công thì phải làm sao?\nTiền trong tài khoản đã bị trừ nhưng người nhận chưa thấy tiền.\nHướng dẫn cách xử lý khi lệnh chuyển tiền bị treo.\nTôi gặp sự cố khi đang chuyển khoản, hãy giúp tôi.\nLàm thế nào để báo cáo một giao dịch bị lỗi?\nTại sao app báo \"Giao dịch không thực hiện được\"?\nHướng dẫn tra cứu nguyên nhân chuyển tiền thất bại.\nTôi phải làm gì nếu chuyển nhầm số tài khoản hoặc sai tên?\nCách liên hệ hỗ trợ khi giao dịch bị báo lỗi hệ thống.\nTại sao lệnh chuyển tiền của tôi ở trạng thái \"Đang xử lý\" quá lâu?\nHướng dẫn cách lấy lại tiền khi giao dịch bị lỗi.\nApp bị văng ra khi đang chuyển tiền thì có sao không?\nLàm sao để kiểm tra mã lỗi giao dịch này nghĩa là gì?\nTôi chuyển khoản xong nhưng không nhận được thông báo xác nhận.\nCách yêu cầu rà soát lại một món tiền bị lỗi.\nHướng dẫn xử lý lỗi không nhận được mã OTP khi chuyển tiền.\nTại sao số dư đã giảm mà giao dịch vẫn báo chưa hoàn tất?\nTôi cần hướng dẫn về việc giải quyết các vấn đề phát sinh khi chuyển khoản.\nPhải làm gì khi hệ thống báo \"Ngân hàng thụ hưởng đang bảo trì\"?"
+    },
+    {
+      "test_question": "Hướng dẫn đăng ký khoản vay thế chấp",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Đăng ký vay thế chấp",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.0933852140077821,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Làm thế nào để xin vay có tài sản thế chấp?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Đăng ký vay thế chấp",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.06060606060606061,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Cách tạo hợp đồng bảo hiểm ô tô",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Tạo hợp đồng bảo hiểm phi nhân thọ bảo hiểm ô tô",
+      "predicted_intent": "Mở chức năng | Mở chức năng Tạo hợp đồng bảo hiểm phi nhân thọ bảo hiểm ô tô",
+      "similarity": 0.062111801242236024,
+      "is_correct": false,
+      "matched_question": "Mở trang mua bảo hiểm ô tô ngay cho tôi.\nCho tôi vào mục đăng ký bảo hiểm trách nhiệm dân sự xe hơi.\nMua bảo hiểm thân vỏ xe luôn bây giờ.\nMở tính năng tạo mới hợp đồng bảo hiểm ô tô.\nVào mục bảo hiểm xe hơi trên ứng dụng.\nCho tôi thực hiện lệnh mua bảo hiểm vật chất xe.\nĐi tới màn hình nhập thông tin biển số xe để mua bảo hiểm.\nMở menu đăng ký bảo hiểm phi nhân thọ cho ô tô.\nTôi muốn tạo một hợp đồng bảo hiểm xe ngay trên app.\nTruy cập vào phần mua bảo hiểm ô tô trực tuyến.\nĐăng ký bảo hiểm xe hơi luôn.\nMở chức năng khởi tạo đơn bảo hiểm ô tô.\nChuyển sang màn hình nộp hồ sơ bảo hiểm xe.\nTôi muốn vào phần mua bảo hiểm ô tô ngay lúc này.\nTìm và mở chỗ đăng ký bảo hiểm xe hộ cái\nNút bắt đầu tạo hợp đồng bảo hiểm ô tô ở đâu, mở nó ra đi.\nVào mục dịch vụ bảo hiểm, chọn bảo hiểm ô tô.\nMở screen điền đơn bảo hiểm vật chất xe hơi.\nCho tôi thực hiện đăng ký bảo hiểm xe ngay.\nĐiều hướng đến trang thanh toán bảo hiểm ô tô bắt buộc."
+    },
+    {
+      "test_question": "Hướng dẫn làm hợp đồng bảo hiểm xe hơi",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Tạo hợp đồng bảo hiểm phi nhân thọ bảo hiểm ô tô",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.11583011583011583,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Làm thế nào để mở tài khoản cá nhân?",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Mở tài khoản cá nhân",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền",
+      "similarity": 0.04930966469428008,
+      "is_correct": false,
+      "matched_question": "App mình có những cách chuyển tiền nào vậy?\nHướng dẫn tôi cách sử dụng chức năng chuyển khoản.\nTôi muốn chuyển tiền thì phải vào đâu?\nCho tôi xem danh sách các dịch vụ chuyển tiền của ngân hàng.\nLàm thế nào để thực hiện một giao dịch gửi tiền?\nChỉ tôi các bước cơ bản để chuyển khoản trên app.\nTôi cần gửi tiền cho người khác, hãy hướng dẫn tôi.\nMục chuyển tiền nằm ở phần nào trong ứng dụng này?\nHướng dẫn các thao tác cần thiết để bắt đầu chuyển tiền.\nTôi mới dùng app, hãy chỉ tôi cách chuyển khoản.\nCác phương thức chuyển khoản hiện có trên ứng dụng là gì?\nCho hỏi làm sao để thực hiện lệnh gửi tiền đi?\nTư vấn cho tôi cách chuyển tiền phù hợp nhất.\nTôi muốn biết về các tính năng giao dịch chuyển tiền.\nHướng dẫn cách thực hiện một món tiền chuyển đi.\nTìm cho tôi mục chuyển tiền.\nCách bắt đầu một giao dịch chuyển khoản mới.\nTôi muốn tìm hiểu về menu chuyển tiền.\nLàm sao để chọn được cách chuyển khoản trên app?\nHướng dẫn tổng quát về việc gửi tiền qua ngân hàng điện tử."
+    },
+    {
+      "test_question": "Hướng dẫn tạo tài khoản mới cho cá nhân",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Mở tài khoản cá nhân",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.1076923076923077,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Cách mở sổ tiết kiệm trực tuyến",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Mở tiền gửi có kỳ hạn trực tuyến",
+      "predicted_intent": "Mở chức năng | Mở chức năng Thanh toán hóa đơn bảo hiểm",
+      "similarity": 0.04738154613466334,
+      "is_correct": false,
+      "matched_question": "Mở trang thanh toán bảo hiểm ngay cho tôi.\nCho tôi đi đóng tiền bảo hiểm.\nNộp phí bảo hiểm ngay bây giờ.\nMở tính năng thanh toán hóa đơn bảo hiểm.\nVào mục bảo hiểm trên app.\nThanh toán phí bảo hiểm Prudential giúp tôi.\nĐi tới màn hình nhập số hợp đồng bảo hiểm.\nMở menu nộp phí bảo hiểm AIA.\nCho tôi trả tiền bảo hiểm của kỳ này.\nTruy cập vào phần nộp phí bảo hiểm.\nĐóng phí bảo hiểm luôn.\nMở chức năng thanh toán bảo hiểm trực tuyến.\nChuyển sang màn hình hóa đơn bảo hiểm.\nTôi muốn trả phí bảo hiểm luôn trên app.\nTìm và mở chỗ nộp phí bảo hiểm hộ cái.\nNút đóng tiền bảo hiểm ở đâu, mở nó ra đi.\nVào thanh toán hóa đơn, chọn mục bảo hiểm.\nMở screen thanh toán bảo hiểm nhanh.\nCho tôi nộp phí bảo hiểm bằng tài khoản này.\nĐiều hướng đến trang thanh toán dịch vụ bảo hiểm."
+    },
+    {
+      "test_question": "Hướng dẫn gửi tiết kiệm online",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Mở tiền gửi có kỳ hạn trực tuyến",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.09561752988047809,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Xin chào!",
+      "expected_intent": "Chào hỏi | Câu chào hỏi",
+      "predicted_intent": "Chào hỏi | Câu cảm ơn",
+      "similarity": 0.01884570082449941,
+      "is_correct": false,
+      "matched_question": "Cảm ơn bạn đã hướng dẫn chi tiết\nMình rất biết ơn sự giúp đỡ của bạn\nXin cảm ơn bạn đã cung cấp hướng dẫn\nCảm ơn vì đã cung cấp thông tin chi tiết\nXin cảm ơn chân thành\nRất cảm ơn bạn đã cập nhật thông tin\nRất cảm ơn vì đã giải thích kỹ\nCảm ơn nhiều, mình sẽ thử nghiệm ngay\nRất cảm ơn, mình sẽ tham khảo thêm\nThành thật cảm ơn bạn\nCảm ơn bạn\nỪm cảm ơn nha\nCảm ơn bạn đã phản hồi nhanh chóng\nXin cảm ơn sâu sắc\nCảm ơn bạn đã trả lời câu hỏi của mình\nXin cảm ơn vì câu trả lời đầy đủ\nCảm ơn bạn đã cho ví dụ minh họa\nVâng, xin cảm ơn\nỪ cảm ơn bạn nhé\nCảm ơn nhiều\nXin cảm ơn bạn đã giải thích rõ ràng\nDạ cảm ơn bạn ạ\nVô cùng cảm ơn\nThật sự biết ơn bạn\nCảm ơn bạn đã cho mình thêm tài liệu\nRồi, cảm ơn nhiều nha\nCảm ơn bạn, mình sẽ thử ngay\nRất cảm ơn, mình sẽ làm theo hướng dẫn\nCảm ơn bạn đã hỗ trợ mình hoàn tất thao tác\nXin gửi lời cảm ơn"
+    },
+    {
+      "test_question": "Hello, tôi muốn hỏi về dịch vụ",
+      "expected_intent": "Chào hỏi | Câu chào hỏi",
+      "predicted_intent": "Chào hỏi | Câu chào hỏi",
+      "similarity": 0.05235602094240838,
+      "is_correct": true,
+      "matched_question": "Chào bạn\nChào Chatbot\nXin chào\nXin chào, tôi cần trợ giúp\nChào support\nChào buổi tối\nChào, bạn có thể hướng dẫn mình không?\nHello\nXin chào, tôi lần đầu sử dụng chatbot\nChào Sacombank\nChào bạn, mình cần trợ giúp\nChào buổi sáng\nXin chào, tôi muốn bắt đầu\nChào bạn, tôi có một số câu hỏi\nChào ngân hàng số\nChào buổi chiều\nChào\nXin chào, mình muốn hỏi chút"
+    },
+    {
+      "test_question": "Cảm ơn bạn đã hỗ trợ!",
+      "expected_intent": "Chào hỏi | Câu cảm ơn",
+      "predicted_intent": "Chào hỏi | Câu chào hỏi",
+      "similarity": 0.04825737265415549,
+      "is_correct": false,
+      "matched_question": "Chào bạn\nChào Chatbot\nXin chào\nXin chào, tôi cần trợ giúp\nChào support\nChào buổi tối\nChào, bạn có thể hướng dẫn mình không?\nHello\nXin chào, tôi lần đầu sử dụng chatbot\nChào Sacombank\nChào bạn, mình cần trợ giúp\nChào buổi sáng\nXin chào, tôi muốn bắt đầu\nChào bạn, tôi có một số câu hỏi\nChào ngân hàng số\nChào buổi chiều\nChào\nXin chào, mình muốn hỏi chút"
+    },
+    {
+      "test_question": "Thanks nhiều nhé",
+      "expected_intent": "Chào hỏi | Câu cảm ơn",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.04219409282700422,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "App rất tuyệt vời!",
+      "expected_intent": "Chào hỏi | Câu khen",
+      "predicted_intent": "Chào hỏi | Câu khen",
+      "similarity": 0.02666666666666667,
+      "is_correct": true,
+      "matched_question": "Bạn hỗ trợ mình rất chuẩn xác\nCách hỗ trợ của bạn rất chu đáo\nBạn đưa ra thông tin rất chính xác\nBạn luôn giải thích rất rõ ràng\nBạn luôn phản hồi chính xác\nCách trả lời của bạn rất thuyết phục\nBạn luôn đưa ra thông tin hợp lý\nMình thật sự đánh giá cao khả năng của bạn\nAI phản hồi cực kỳ nhanh chóng\nBạn giải thích rõ đến từng bước\nMình thấy bạn cực kỳ thông minh\nBạn xử lý vấn đề quá chuẩn xác\nCách bạn hướng dẫn rất cụ thể\nBạn luôn khiến mình yên tâm khi hỏi\nBạn giải đáp thắc mắc rất chi tiết\nCách bạn hỗ trợ rất chuyên nghiệp\nMình rất an tâm khi có bạn hỗ trợ\nBạn giúp mình tháo gỡ khó khăn rất nhanh\nBạn rất tuyệt vời khi hỗ trợ mình\nAI này rất thông minh và hữu ích\nBạn đưa ra giải pháp rất hợp lý\nBạn thật sự rất thông minh và hữu ích\nMình thấy bạn làm việc rất chuyên nghiệp\nMình đánh giá cao khả năng phân tích của bạn\nBạn luôn làm mình bất ngờ vì sự chính xác\nBạn đưa ra thông tin cực kỳ hữu ích\nBạn làm mình cảm thấy được hỗ trợ tốt\nBạn thật sự làm việc quá tốt\nBạn đưa ra ví dụ minh họa rất dễ hiểu\nBạn hỗ trợ quá nhanh"
+    },
+    {
+      "test_question": "Dịch vụ quá tốt",
+      "expected_intent": "Chào hỏi | Câu khen",
+      "predicted_intent": "Chào hỏi | Câu chê",
+      "similarity": 0.023835319609967497,
+      "is_correct": false,
+      "matched_question": "Bạn trả lời thiếu chính xác\nBạn chưa làm rõ vấn đề\nBạn giải thích chưa rõ ràng\nBạn chưa giải thích kỹ càng\nThông tin bạn đưa ra chưa đủ thuyết phục\nCâu trả lời này không giúp được gì\nMình thấy bạn thiếu chi tiết\nCâu trả lời này còn quá chung\nBạn chưa cẩn thận trong câu trả lời\nBạn làm mình mất nhiều thời gian\nCâu trả lời này quá chung chung\nBạn chưa làm rõ ý nghĩa câu hỏi\nTệ vl\nChả hữu ích gì\nBạn trả lời không làm mình yên tâm\nBạn chưa hỗ trợ mình tốt\nBạn chưa giúp mình tháo gỡ khó khăn\nThông tin bạn đưa ra chưa đáng tin\nBạn chưa giải quyết được vấn đề\nBạn chưa tập trung vào trọng tâm câu hỏi\nBạn phản hồi chậm quá\nCâu trả lời này thiếu sự rõ ràng\nBạn hỗ trợ chưa tận tâm\nBạn chưa hiểu đúng câu hỏi\nBạn chưa chú ý đến câu hỏi của mình\nBạn chưa hỗ trợ đúng lúc cần thiết\nCách giải thích của bạn quá vòng vo\nBạn chưa cẩn thận trong trả lời\nBạn chưa tập trung vào ý chính\nBạn chưa đưa ra giải pháp hợp lý"
+    },
+    {
+      "test_question": "Tạm biệt nhé!",
+      "expected_intent": "Chào hỏi | Câu chào",
+      "predicted_intent": "Chào hỏi | Câu tạm biệt",
+      "similarity": 0.027554535017221583,
+      "is_correct": false,
+      "matched_question": "Tạm biệt AI, cảm ơn nhiều nhé\nTạm biệt bạn AI, chúc bạn vui vẻ\nHẹn gặp lại AI sau, tạm biệt\nTạm biệt nhé, hẹn sớm gặp lại AI\nTạm biệt bạn AI, chúc bạn an lành\nBye bye bạn, chúc một ngày may mắn\nMình nghỉ ngơi, chào bạn nhé\nMình tắt đây, chào bạn nhé\nCảm ơn nhiều, chào AI nhé\nBye bye bạn\nMình nghỉ đây, tạm biệt bạn\nChào trợ lý nha\nChào bạn nhé, hẹn hôm khác\nChào bạn, hẹn mai trò chuyện tiếp\nTạm biệt AI, hôm khác mình nói tiếp\nChào bạn, hôm khác trò chuyện tiếp\nBye, hôm khác nói chuyện tiếp\nChào bạn, hẹn gặp sau nhé\nBye, cảm ơn nhiều\nChào bạn, hôm nay vậy là đủ\nBye bye nha\nHôm nay vậy thôi, tạm biệt bạn\nChào bạn, hẹn lần tới nha\nTạm biệt, hẹn lần tới trò chuyện tiếp\nTạm biệt AI, hẹn buổi khác\nChào bạn, mong lần sau gặp lại\nMình log out đây, chào nhé\nTạm biệt AI, hẹn buổi trò chuyện khác\nChào AI, mình kết thúc ở đây\nTạm biệt bạn AI, mong gặp lại sớm"
+    },
+    {
+      "test_question": "Bye bye",
+      "expected_intent": "Chào hỏi | Câu chào",
+      "predicted_intent": "Mở chức năng | Mở chức năng Xem danh sách cơ hội",
+      "similarity": 0.017220172201722016,
+      "is_correct": false,
+      "matched_question": "Mở danh sách cơ hội ngay cho tôi.\nCho tôi vào trang quản lý cơ hội bán hàng.\nTruy cập cho tôi danh sách cơ hội\nTruy cập mục cơ hội kinh doanh trên app.\nHiển thị danh sách cơ hội của tôi.\nVào menu \"Cơ hội bán hàng\".\nMở ngay danh mục cơ hội đang quản lý.\nCho tôi đi tới màn hình pipeline cơ hội.\nMở trang tổng hợp các cơ hội kinh doanh.\nTruy cập nhanh vào phần danh sách cơ hội tiềm năng.\nDẫn tôi đến mục hiển thị toàn bộ cơ hội.\nMở tính năng tra cứu cơ hội bán hàng.\nVào trang quản lý cơ hội ngay lúc này.\nCho tôi xem danh sách cơ hội mới cập nhật.\nMở danh sách các cơ hội theo sản phẩm.\nĐi tới màn hình theo dõi cơ hội bán hàng.\nVào trang danh sách cơ hội nhân viên phụ trách.\nCho tôi truy cập nhanh vào menu cơ hội.\nMở danh sách các cơ hội đang mở của tôi.\nĐiều hướng đến trang hiển thị pipeline bán hàng."
+    },
+    {
+      "test_question": "Cho tôi biết chính sách vay tiêu dùng",
+      "expected_intent": "DOCUMENTS | Chính sách vay",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động cố định",
+      "similarity": 0.06976744186046512,
+      "is_correct": false,
+      "matched_question": "thanh toán di động cố định\nHướng dẫn tôi cách thanh toán hóa đơn di động cố định\nLàm sao để hoàn thành hóa đơn di động cố định\nHóa đơn di động cố định, hướng dẫn cho tôi\nHãy chỉ tôi cách thanh toán hóa đơn di động cố định\n"
+    },
+    {
+      "test_question": "Xin hỏi về các điều khoản vay vốn",
+      "expected_intent": "DOCUMENTS | Chính sách vay",
+      "predicted_intent": "Chào hỏi | Câu cảm ơn",
+      "similarity": 0.043528064146620846,
+      "is_correct": false,
+      "matched_question": "Cảm ơn bạn đã hướng dẫn chi tiết\nMình rất biết ơn sự giúp đỡ của bạn\nXin cảm ơn bạn đã cung cấp hướng dẫn\nCảm ơn vì đã cung cấp thông tin chi tiết\nXin cảm ơn chân thành\nRất cảm ơn bạn đã cập nhật thông tin\nRất cảm ơn vì đã giải thích kỹ\nCảm ơn nhiều, mình sẽ thử nghiệm ngay\nRất cảm ơn, mình sẽ tham khảo thêm\nThành thật cảm ơn bạn\nCảm ơn bạn\nỪm cảm ơn nha\nCảm ơn bạn đã phản hồi nhanh chóng\nXin cảm ơn sâu sắc\nCảm ơn bạn đã trả lời câu hỏi của mình\nXin cảm ơn vì câu trả lời đầy đủ\nCảm ơn bạn đã cho ví dụ minh họa\nVâng, xin cảm ơn\nỪ cảm ơn bạn nhé\nCảm ơn nhiều\nXin cảm ơn bạn đã giải thích rõ ràng\nDạ cảm ơn bạn ạ\nVô cùng cảm ơn\nThật sự biết ơn bạn\nCảm ơn bạn đã cho mình thêm tài liệu\nRồi, cảm ơn nhiều nha\nCảm ơn bạn, mình sẽ thử ngay\nRất cảm ơn, mình sẽ làm theo hướng dẫn\nCảm ơn bạn đã hỗ trợ mình hoàn tất thao tác\nXin gửi lời cảm ơn"
+    }
+  ],
+  "timestamp": "2026-01-06T17:00:22.204014"
+}

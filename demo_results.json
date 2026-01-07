@@ -1,0 +1,49 @@
+{
+  "accuracy": 100.0,
+  "total": 5,
+  "correct": 5,
+  "incorrect": 0,
+  "details": [
+    {
+      "test_question": 49,
+      "expected_intent": "Hướng dẫn | Hướng dẫn Tạo hợp đồng bảo hiểm phi nhân thọ bảo hiểm ô tô",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Tạo hợp đồng bảo hiểm phi nhân thọ bảo hiểm ô tô",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 49
+    },
+    {
+      "test_question": 16,
+      "expected_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn nước",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn nước",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 16
+    },
+    {
+      "test_question": 33,
+      "expected_intent": "Mở chức năng | Mở chức năng Đăng ký vay thế chấp",
+      "predicted_intent": "Mở chức năng | Mở chức năng Đăng ký vay thế chấp",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 33
+    },
+    {
+      "test_question": 52,
+      "expected_intent": "Mở chức năng | Mở chức năng Tạo hợp đồng bảo hiểm nhân thọ",
+      "predicted_intent": "Mở chức năng | Mở chức năng Tạo hợp đồng bảo hiểm nhân thọ",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 52
+    },
+    {
+      "test_question": 82,
+      "expected_intent": "DOCUMENTS | Chính sách tiết kiệm",
+      "predicted_intent": "DOCUMENTS | Chính sách tiết kiệm",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 82
+    }
+  ],
+  "timestamp": "2026-01-06T14:38:27.682154"
+}

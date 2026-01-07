@@ -1,0 +1,271 @@
+{
+  "accuracy": 53.333333333333336,
+  "total": 15,
+  "correct": 8,
+  "incorrect": 7,
+  "model_used": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "method": "AI with Examples (60%) + Keywords (40%)",
+  "details": [
+    {
+      "test_question": "Chuyển khoản Napas 24/7",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Napas",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Napas",
+      "similarity": 0.7481437921524048,
+      "is_correct": true,
+      "matched_examples": [
+        "Cách chuyển khoản Napas trên ứng dụng này như thế nào?",
+        "Hướng dẫn mình các bước chuyển tiền nhanh 24/7.",
+        "Làm sao để dùng dịch vụ Napas để gửi tiền sang ngân hàng khác?"
+      ],
+      "matched_keywords": [
+        "Napas",
+        "chuyển tiền nhanh",
+        "24/7",
+        "liên ngân hàng nhanh",
+        "cổng Napas"
+      ]
+    },
+    {
+      "test_question": "Citad cho giao dịch lớn",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Citad",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền Citad",
+      "similarity": 0.7536498308181763,
+      "is_correct": true,
+      "matched_examples": [
+        "Cách thực hiện chuyển tiền qua hệ thống Citad như thế nào?",
+        "Hướng dẫn tôi các bước chuyển tiền thường liên ngân hàng.",
+        "Làm sao để chuyển tiền Citad cho các giao dịch giá trị lớn?"
+      ],
+      "matched_keywords": [
+        "Citad",
+        "chuyển tiền thường",
+        "chuyển tiền qua Ngân hàng Nhà nước",
+        "lệnh chuyển tiền giá trị lớn"
+      ]
+    },
+    {
+      "test_question": "Thanh toán hóa đơn điện",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn điện",
+      "predicted_intent": "Mở chức năng | Mở chức năng Thanh toán hóa đơn điện",
+      "similarity": 0.7691095471382141,
+      "is_correct": false,
+      "matched_examples": [
+        "Mở trang thanh toán tiền điện ngay cho tôi.",
+        "Cho tôi đi đóng tiền điện.",
+        "Nộp tiền điện ngay bây giờ."
+      ],
+      "matched_keywords": [
+        "Trang tiền điện",
+        "màn hình hóa đơn",
+        "mục điện",
+        "tiền điện",
+        "lệnh thanh toán"
+      ]
+    },
+    {
+      "test_question": "Đóng tiền nước online",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn nước",
+      "predicted_intent": "Mở chức năng | Mở chức năng Thanh toán hóa đơn nước",
+      "similarity": 0.776248037815094,
+      "is_correct": false,
+      "matched_examples": [
+        "Mở trang thanh toán tiền nước ngay cho tôi.",
+        "Cho tôi đi đóng tiền nước.",
+        "Nộp tiền nước ngay bây giờ."
+      ],
+      "matched_keywords": [
+        "Mục tiền nước",
+        "màn hình nước",
+        "trang thanh toán nước",
+        "tiền nước",
+        "menu hóa đơn nước"
+      ]
+    },
+    {
+      "test_question": "Chuyển khoản bị lỗi",
+      "expected_intent": "Hướng dẫn | Hướng dẫn lỗi giao dịch",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn lỗi giao dịch",
+      "similarity": 0.751592755317688,
+      "is_correct": true,
+      "matched_examples": [
+        "Tại sao tôi chuyển khoản bị báo lỗi?",
+        "Giao dịch chuyển tiền không thành công thì phải làm sao?",
+        "Tiền trong tài khoản đã bị trừ nhưng người nhận chưa thấy tiền."
+      ],
+      "matched_keywords": [
+        "Lỗi",
+        "sự cố",
+        "thất bại",
+        "trừ tiền",
+        "treo lệnh"
+      ]
+    },
+    {
+      "test_question": "Vay thế chấp tài sản",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Đăng ký vay thế chấp",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Đăng ký vay thế chấp",
+      "similarity": 0.7859897613525391,
+      "is_correct": true,
+      "matched_examples": [
+        "Quy trình vay tiền thế chấp sổ đỏ tại ngân hàng như thế nào?",
+        "Hướng dẫn mình các bước đăng ký vay vốn có tài sản đảm bảo.",
+        "Tôi muốn biết thủ tục thế chấp ô tô để vay tiền trên app."
+      ],
+      "matched_keywords": [
+        "Vay thế chấp",
+        "tài sản đảm bảo",
+        "sổ đỏ",
+        "sổ hồng",
+        "thế chấp ô tô"
+      ]
+    },
+    {
+      "test_question": "Bảo hiểm xe ô tô",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Tạo hợp đồng bảo hiểm phi nhân thọ bảo hiểm ô tô",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Tạo hợp đồng bảo hiểm phi nhân thọ bảo hiểm ô tô",
+      "similarity": 0.8955351114273071,
+      "is_correct": true,
+      "matched_examples": [
+        "Làm thế nào để mua bảo hiểm ô tô trực tuyến trên ứng dụng?",
+        "Hướng dẫn mình các bước đăng ký bảo hiểm vật chất xe hơi với.",
+        "Quy trình mua bảo hiểm trách nhiệm dân sự bắt buộc cho ô tô là gì?"
+      ],
+      "matched_keywords": [
+        "Bảo hiểm ô tô",
+        "bảo hiểm xe hơi",
+        "TNDS bắt buộc",
+        "bảo hiểm thân vỏ",
+        "vật chất xe"
+      ]
+    },
+    {
+      "test_question": "Mở tài khoản cá nhân",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Mở tài khoản cá nhân",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Mở tài khoản cá nhân",
+      "similarity": 0.8638681173324585,
+      "is_correct": true,
+      "matched_examples": [
+        "Làm thế nào để mở tài khoản ngân hàng trực tuyến trên app?",
+        "Hướng dẫn mình các bước đăng ký tài khoản thanh toán mới.",
+        "Quy trình định danh eKYC để mở tài khoản cá nhân là gì?"
+      ],
+      "matched_keywords": [
+        "Tài khoản thanh toán",
+        "số tài khoản",
+        "tài khoản số đẹp",
+        "định danh điện tử",
+        "eKYC"
+      ]
+    },
+    {
+      "test_question": "Gửi tiết kiệm có kỳ hạn",
+      "expected_intent": "Hướng dẫn | Hướng dẫn Mở tiền gửi có kỳ hạn trực tuyến",
+      "predicted_intent": "DOCUMENTS | Chính sách tiết kiệm",
+      "similarity": 0.8492677211761475,
+      "is_correct": false,
+      "matched_examples": [
+        "Sacombank đang cung cấp những sản phẩm tiết kiệm nào?",
+        "Sacombank hiện triển khai những loại hình tiết kiệm nào?",
+        "Sacombank đang cung cấp những hình thức tiết kiệm nào?"
+      ],
+      "matched_keywords": [
+        "chính sách",
+        "tiết kiệm"
+      ]
+    },
+    {
+      "test_question": "Chính sách vay tiêu dùng",
+      "expected_intent": "DOCUMENTS | Chính sách vay",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Vay Tiêu dùng",
+      "similarity": 0.8695176839828491,
+      "is_correct": false,
+      "matched_examples": [
+        "Làm sao để đăng ký một khoản vay tiêu dùng trên app?",
+        "Hướng dẫn mình các bước vay tiền mua sắm cá nhân.",
+        "Quy trình vay tiêu dùng không thế chấp của ngân hàng là gì?"
+      ],
+      "matched_keywords": [
+        "Vay tiêu dùng",
+        "vay mua sắm",
+        "vay chi tiêu",
+        "khoản vay cá nhân",
+        "vay không thế chấp"
+      ]
+    },
+    {
+      "test_question": "Hello",
+      "expected_intent": "Chào hỏi | Câu chào hỏi",
+      "predicted_intent": "Chào hỏi | Câu chào hỏi",
+      "similarity": 0.9221808314323425,
+      "is_correct": true,
+      "matched_examples": [
+        "Chào bạn",
+        "Chào Chatbot",
+        "Xin chào"
+      ],
+      "matched_keywords": []
+    },
+    {
+      "test_question": "Cảm ơn",
+      "expected_intent": "Chào hỏi | Câu cảm ơn",
+      "predicted_intent": "Chào hỏi | Câu cảm ơn",
+      "similarity": 0.9251428842544556,
+      "is_correct": true,
+      "matched_examples": [
+        "Cảm ơn bạn đã hướng dẫn chi tiết",
+        "Mình rất biết ơn sự giúp đỡ của bạn",
+        "Xin cảm ơn bạn đã cung cấp hướng dẫn"
+      ],
+      "matched_keywords": []
+    },
+    {
+      "test_question": "Tuyệt vời",
+      "expected_intent": "Chào hỏi | Câu khen",
+      "predicted_intent": "Chào hỏi | Câu chào hỏi",
+      "similarity": 0.5920583605766296,
+      "is_correct": false,
+      "matched_examples": [
+        "Chào bạn",
+        "Chào Chatbot",
+        "Xin chào"
+      ],
+      "matched_keywords": []
+    },
+    {
+      "test_question": "Bye",
+      "expected_intent": "Chào hỏi | Câu chào",
+      "predicted_intent": "Chào hỏi | Câu tạm biệt",
+      "similarity": 0.939906120300293,
+      "is_correct": false,
+      "matched_examples": [
+        "Tạm biệt AI, cảm ơn nhiều nhé",
+        "Tạm biệt bạn AI, chúc bạn vui vẻ",
+        "Hẹn gặp lại AI sau, tạm biệt"
+      ],
+      "matched_keywords": [
+        "tạm biệt",
+        "bye"
+      ]
+    },
+    {
+      "test_question": "Tôi muốn chuyển một số tiền cho người thân ở cùng ngân hàng",
+      "expected_intent": "Hướng dẫn | Hướng dẫn chuyển tiền trong ngân hàng",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Chuyển tiền đến Ngân hàng khác",
+      "similarity": 0.7852299213409424,
+      "is_correct": false,
+      "matched_examples": [
+        "Làm thế nào để chuyển tiền từ app này sang ngân hàng khác?",
+        "Hướng dẫn mình các bước gửi tiền liên ngân hàng.",
+        "Cách chuyển khoản cho một người không dùng chung ngân hàng với mình."
+      ],
+      "matched_keywords": [
+        "Liên ngân hàng",
+        "ngân hàng bạn",
+        "bank khác",
+        "ngoài hệ thống",
+        "ngoại mạng"
+      ]
+    }
+  ],
+  "timestamp": "2026-01-06T15:41:45.950772"
+}

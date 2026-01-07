@@ -1,0 +1,89 @@
+{
+  "accuracy": 100.0,
+  "total": 10,
+  "correct": 10,
+  "incorrect": 0,
+  "details": [
+    {
+      "test_question": 72,
+      "expected_intent": "Hướng dẫn | Hướng dẫn Xem chi tiết hồ sơ",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Xem chi tiết hồ sơ",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 72
+    },
+    {
+      "test_question": 54,
+      "expected_intent": "Hướng dẫn | Hướng dẫn Xem danh sách leads",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Xem danh sách leads",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 54
+    },
+    {
+      "test_question": 43,
+      "expected_intent": "Mở chức năng | Mở chức năng Danh sách khách hàng của tôi",
+      "predicted_intent": "Mở chức năng | Mở chức năng Danh sách khách hàng của tôi",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 43
+    },
+    {
+      "test_question": 76,
+      "expected_intent": "Chào hỏi | Câu chê",
+      "predicted_intent": "Chào hỏi | Câu chê",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 76
+    },
+    {
+      "test_question": 24,
+      "expected_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động trả sau",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Thanh toán hóa đơn di động trả sau",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 24
+    },
+    {
+      "test_question": 42,
+      "expected_intent": "Hướng dẫn | Hướng dẫn Xem danh sách khách hàng của tôi",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Xem danh sách khách hàng của tôi",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 42
+    },
+    {
+      "test_question": 9,
+      "expected_intent": "Hướng dẫn | Hướng dẫn Nguồn tiền",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Nguồn tiền",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 9
+    },
+    {
+      "test_question": 12,
+      "expected_intent": "Hướng dẫn | Hướng dẫn Trạng thái giao dịch",
+      "predicted_intent": "Hướng dẫn | Hướng dẫn Trạng thái giao dịch",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 12
+    },
+    {
+      "test_question": 21,
+      "expected_intent": "Mở chức năng | Mở chức năng thanh toán hóa đơn cước viễn thông truyền hình cáp",
+      "predicted_intent": "Mở chức năng | Mở chức năng thanh toán hóa đơn cước viễn thông truyền hình cáp",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 21
+    },
+    {
+      "test_question": 41,
+      "expected_intent": "Mở chức năng | Mở chức năng Mở tài khoản cá nhân",
+      "predicted_intent": "Mở chức năng | Mở chức năng Mở tài khoản cá nhân",
+      "similarity": 1.0,
+      "is_correct": true,
+      "matched_question": 41
+    }
+  ],
+  "timestamp": "2026-01-06T14:37:43.857348"
+}

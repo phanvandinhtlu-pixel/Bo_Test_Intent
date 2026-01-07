@@ -1,0 +1,85 @@
+﻿Γ£ô ─É├ú tß║úi file: data.xlsx
+Γ£ô C├íc sheet c├│ sß║╡n: ['Documents']
+
+============================================================
+Cß║ñU TR├ÜC Dß╗« LIß╗åU
+============================================================
+Sß╗æ h├áng: 85
+C├íc cß╗Öt: ['doc_id', 'document', 'description', 'examples', 'keyword', 'metadata']
+
+Mß║½u dß╗» liß╗çu (5 h├áng ─æß║ºu):
+   doc_id  ... metadata
+0       0  ...       {}
+1       1  ...       {}
+2       2  ...       {}
+3       3  ...       {}
+4       4  ...       {}
+
+[5 rows x 6 columns]
+============================================================
+
+
+Danh s├ích cß╗Öt trong file Excel: ['doc_id', 'document', 'description', 'examples', 'keyword', 'metadata']
+
+Sß╗¡ dß╗Ñng cß╗Öt c├óu hß╗Åi: 'doc_id'
+Sß╗¡ dß╗Ñng cß╗Öt intent: 'document'
+
+─Éang tß║ío bß╗Ö c├óu hß╗Åi test mß║½u...
+
+
+================================================================================
+Kß║╛T QUß║ó ─É├üNH GI├ü
+================================================================================
+
+Γ£ô C├óu hß╗Åi 1/5:
+  C├óu hß╗Åi test: 49
+  Intent mong ─æß╗úi: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 100.00%
+  C├óu hß╗Åi khß╗¢p: 49
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ô C├óu hß╗Åi 2/5:
+  C├óu hß╗Åi test: 16
+  Intent mong ─æß╗úi: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+  Intent dß╗▒ ─æo├ín: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 100.00%
+  C├óu hß╗Åi khß╗¢p: 16
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ô C├óu hß╗Åi 3/5:
+  C├óu hß╗Åi test: 33
+  Intent mong ─æß╗úi: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng ─É─âng k├╜ vay thß║┐ chß║Ñp
+  Intent dß╗▒ ─æo├ín: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng ─É─âng k├╜ vay thß║┐ chß║Ñp
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 100.00%
+  C├óu hß╗Åi khß╗¢p: 33
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ô C├óu hß╗Åi 4/5:
+  C├óu hß╗Åi test: 52
+  Intent mong ─æß╗úi: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm nh├ón thß╗ì
+  Intent dß╗▒ ─æo├ín: Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm nh├ón thß╗ì
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 100.00%
+  C├óu hß╗Åi khß╗¢p: 52
+  Kß║┐t quß║ú: ─É├ÜNG
+
+Γ£ô C├óu hß╗Åi 5/5:
+  C├óu hß╗Åi test: 82
+  Intent mong ─æß╗úi: DOCUMENTS | Ch├¡nh s├ích tiß║┐t kiß╗çm
+  Intent dß╗▒ ─æo├ín: DOCUMENTS | Ch├¡nh s├ích tiß║┐t kiß╗çm
+  ─Éß╗Ö t╞░╞íng ─æß╗ông: 100.00%
+  C├óu hß╗Åi khß╗¢p: 82
+  Kß║┐t quß║ú: ─É├ÜNG
+
+================================================================================
+Tß╗öNG Kß║╛T
+================================================================================
+Tß╗òng sß╗æ c├óu hß╗Åi: 5
+Sß╗æ c├óu ─æ├║ng: 5
+Sß╗æ c├óu sai: 0
+─Éß╗ÿ CH├ìNH X├üC: 100.00%
+================================================================================
+
+Γ£ô ─É├ú l╞░u kß║┐t quß║ú v├áo: demo_results.json
+
+Ho├án th├ánh! Kß║┐t quß║ú ─æ├ú ─æ╞░ß╗úc l╞░u v├áo demo_results.json

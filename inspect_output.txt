@@ -1,0 +1,312 @@
+﻿================================================================================
+TH├öNG TIN CHI TIß║╛T Vß╗Ç Dß╗« LIß╗åU
+================================================================================
+
+Sß╗æ h├áng: 85
+Sß╗æ cß╗Öt: 6
+
+C├íc cß╗Öt: ['doc_id', 'document', 'description', 'examples', 'keyword', 'metadata']
+
+================================================================================
+Mß║¬U Dß╗« LIß╗åU (10 h├áng ─æß║ºu ti├¬n)
+================================================================================
+
+--- H├áng 0 ---
+doc_id: 0
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+description: Cung cß║Ñp th├┤ng tin v├á c├ích thß╗▒c hiß╗çn chuyß╗ân tiß╗ün c├╣ng ng├ón h├áng
+examples: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i d├╣ng c├╣ng ng├ón h├áng m├¼nh?
+C├ích chuyß╗ân khoß║ún nß╗Öi bß╗Ö tr├¬n app nh╞░...
+keyword: c├╣ng ng├ón h├áng, nß╗Öi bß╗Ö, c├╣ng hß╗ç thß╗æng, c├╣ng bank
+metadata: {}
+
+--- H├áng 1 ---
+doc_id: 1
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas
+description: Cung cß║Ñp th├┤ng tin v├á c├ích thß╗▒c hiß╗çn chuyß╗ân tiß╗ün nhanh li├¬n ng├ón h├áng qua hß╗ç thß╗æng Napas, nhß║¡n tiß╗ün ...
+examples: C├ích chuyß╗ân khoß║ún Napas tr├¬n ß╗⌐ng dß╗Ñng n├áy nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün nhanh 24/...
+keyword: Napas, chuyß╗ân tiß╗ün nhanh, 24/7, li├¬n ng├ón h├áng nhanh, cß╗òng Napas, hß╗ç thß╗æng Napas
+metadata: {}
+
+--- H├áng 2 ---
+doc_id: 2
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad
+description: Citad l├á hß╗ç thß╗æng chuyß╗ân tiß╗ün "Th╞░ß╗¥ng" cß╗ºa Ng├ón h├áng Nh├á n╞░ß╗¢c. N├│ th╞░ß╗¥ng d├╣ng cho c├íc m├│n tiß╗ün lß╗¢n, ...
+examples: C├ích thß╗▒c hiß╗çn chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün th╞░ß╗¥ng...
+keyword: Citad, chuyß╗ân tiß╗ün th╞░ß╗¥ng, chuyß╗ân tiß╗ün qua Ng├ón h├áng Nh├á n╞░ß╗¢c, lß╗çnh chuyß╗ân tiß╗ün gi├í trß╗ï lß╗¢n
+metadata: {}
+
+--- H├áng 3 ---
+doc_id: 3
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc
+description: Cung cß║Ñp th├┤ng tin v├á c├íc b╞░ß╗¢c thß╗▒c hiß╗çn gß╗¡i tiß╗ün tß╗½ t├ái khoß║ún hiß╗çn tß║íi sang mß╗Öt ng├ón h├áng kh├íc tron...
+examples: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün tß╗½ app n├áy sang ng├ón h├áng kh├íc?
+H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c gß╗¡i tiß╗ün li├¬n ng├ó...
+keyword: Li├¬n ng├ón h├áng, ng├ón h├áng bß║ín, bank kh├íc, ngo├ái hß╗ç thß╗æng, ngoß║íi mß║íng, ng├ón h├áng ─æß╗æi t├íc,  bß║»n tiß╗ün r...
+metadata: {}
+
+--- H├áng 4 ---
+doc_id: 4
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗
+description: H╞░ß╗¢ng dß║½n c├ích thß╗▒c hiß╗çn giao dß╗ïch chuyß╗ân tiß╗ün bß║▒ng thß║╗.
+examples: C├ích chuyß╗ân khoß║ún v├áo sß╗æ thß║╗ ng├ón h├áng nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n m├¼nh gß╗¡i tiß╗ün bß║▒ng d├úy sß╗æ in tr├¬n mß║╖t ...
+keyword: Sß╗æ thß║╗, mß║╖t tr╞░ß╗¢c thß║╗, thß║╗ ATM, thß║╗ Visa, Mastercard, card number, Chuyß╗ân v├áo thß║╗, bß║»n tiß╗ün qua sß╗æ t...
+metadata: {}
+
+--- H├áng 5 ---
+doc_id: 5
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün sß╗æ t├ái khoß║ún
+description: H╞░ß╗¢ng dß║½n quy tr├¼nh chuyß╗ân tiß╗ün bß║▒ng c├ích nhß║¡p sß╗æ t├ái khoß║ún ng├ón h├áng cß╗ºa ng╞░ß╗¥i nhß║¡n. 
+examples: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün bß║▒ng sß╗æ t├ái khoß║ún?
+H╞░ß╗¢ng dß║½n m├¼nh c├ích gß╗¡i tiß╗ün qua STK ng├ón h├áng.
+C├íc b╞░...
+keyword: Sß╗æ t├ái khoß║ún, STK, sß╗æ TK, t├ái khoß║ún thß╗Ñ h╞░ß╗ƒng, danh s├ích thß╗Ñ h╞░ß╗ƒng, ─æß║ºu sß╗æ t├ái khoß║ún, Nhß║¡p sß╗æ t├ái kh...
+metadata: {}
+
+--- H├áng 6 ---
+doc_id: 6
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün quß╗æc tß║┐
+description: H╞░ß╗¢ng dß║½n c├íc b╞░ß╗¢c, thß╗º tß╗Ñc v├á ─æiß╗üu kiß╗çn ─æß╗â thß╗▒c hiß╗çn chuyß╗ân tiß╗ün tß╗½ Viß╗çt Nam ra ng├ón h├áng n╞░ß╗¢c ngo├á...
+examples: L├ám sao ─æß╗â chuyß╗ân tiß╗ün ra n╞░ß╗¢c ngo├ái qua ß╗⌐ng dß╗Ñng n├áy?
+H╞░ß╗¢ng dß║½n quy tr├¼nh gß╗¡i tiß╗ün quß╗æc tß║┐ cho ng╞░ß╗¥...
+keyword: Quß╗æc tß║┐, n╞░ß╗¢c ngo├ái, xuy├¬n bi├¬n giß╗¢i, m├ú SWIFT, m├ú BIC, ngoß║íi tß╗ç, ph├¡ chuyß╗ân tiß╗ün quß╗æc tß║┐, tß╗╖ gi├í, D...
+metadata: {}
+
+--- H├áng 7 ---
+doc_id: 7
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün
+description: Cung cß║Ñp th├┤ng tin tß╗òng quan vß╗ü c├íc t├¡nh n─âng chuyß╗ân tiß╗ün c├│ tr├¬n ß╗⌐ng dß╗Ñng. 
+examples: App m├¼nh c├│ nhß╗»ng c├ích chuyß╗ân tiß╗ün n├áo vß║¡y?
+H╞░ß╗¢ng dß║½n t├┤i c├ích sß╗¡ dß╗Ñng chß╗⌐c n─âng chuyß╗ân khoß║ún.
+T├┤i m...
+keyword: C├íc c├ích chuyß╗ân khoß║ún, t├¡nh n─âng chuyß╗ân tiß╗ün, danh s├ích dß╗ïch vß╗Ñ gß╗¡i tiß╗ün, menu chuyß╗ân khoß║ún, T├¼m hiß╗â...
+metadata: {}
+
+--- H├áng 8 ---
+doc_id: 83
+document: DOCUMENTS | Ch├¡nh s├ích vay
+description: Trß║ú lß╗¥i ng╞░ß╗¥i d├╣ng vß╗ü c├íc ch├¡nh s├ích vay cß╗ºa ng├ón h├áng
+examples: Xin cho biß║┐t ─æiß╗üu kiß╗çn v├á thß╗º tß╗Ñc vay ti├¬u d├╣ng tß║íi Sacombank?
+Cho t├┤i hß╗Åi vß╗ü ch╞░╞íng tr├¼nh vay ti├¬u ...
+keyword: Ch├¡nh s├ích, vay
+metadata: {}
+
+--- H├áng 9 ---
+doc_id: 8
+document: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n lß╗ùi giao dß╗ïch
+description: H╞░ß╗¢ng dß║½n ng╞░ß╗¥i d├╣ng c├ích xß╗¡ l├╜, tra cß╗⌐u hoß║╖c b├ío c├ío khi gß║╖p sß╗▒ cß╗æ trong qu├í tr├¼nh giao dß╗ïch.
+examples: Tß║íi sao t├┤i chuyß╗ân khoß║ún bß╗ï b├ío lß╗ùi?
+Giao dß╗ïch chuyß╗ân tiß╗ün kh├┤ng th├ánh c├┤ng th├¼ phß║úi l├ám sao?
+Tiß╗ün t...
+keyword: Lß╗ùi, sß╗▒ cß╗æ, thß║Ñt bß║íi, trß╗½ tiß╗ün, treo lß╗çnh, kh├┤ng th├ánh c├┤ng, m├ú lß╗ùi, Xß╗¡ l├╜ lß╗ùi, b├ío c├ío, khiß║┐u nß║íi, ...
+metadata: {}
+
+================================================================================
+C├üC INTENT TRONG Dß╗« LIß╗åU
+================================================================================
+
+Sß╗æ l╞░ß╗úng intent: 85
+
+Danh s├ích c├íc intent:
+1. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng
+2. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas
+3. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad
+4. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc
+5. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗
+6. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün sß╗æ t├ái khoß║ún
+7. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün quß╗æc tß║┐
+8. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün
+9. DOCUMENTS | Ch├¡nh s├ích vay
+10. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n lß╗ùi giao dß╗ïch
+11. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Nguß╗ôn tiß╗ün
+12. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Tß║ío mß╗¢i tra so├ít giao dß╗ïch
+13. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Theo d├╡i tra so├ít giao dß╗ïch
+14. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Trß║íng th├íi giao dß╗ïch
+15. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n N├óng hß║ín mß╗⌐c giao dß╗ïch
+16. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín ─æiß╗çn
+17. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Thanh to├ín h├│a ─æ╞ín ─æiß╗çn
+18. DDQ | Dynamic Data Query
+19. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+20. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Thanh to├ín h├│a ─æ╞ín n╞░ß╗¢c
+21. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín internet
+22. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Thanh to├ín h├│a ─æ╞ín Internet
+23. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín c╞░ß╗¢c viß╗àn th├┤ng truyß╗ün h├¼nh c├íp
+24. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng thanh to├ín h├│a ─æ╞ín c╞░ß╗¢c viß╗àn th├┤ng truyß╗ün h├¼nh c├íp
+25. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín bß║úo hiß╗âm
+26. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Thanh to├ín h├│a ─æ╞ín bß║úo hiß╗âm
+27. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng trß║ú sau
+28. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng thanh to├ín h├│a ─æ╞ín di ─æß╗Öng trß║ú sau
+29. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+30. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng thanh to├ín h├│a ─æ╞ín di ─æß╗Öng cß╗æ ─æß╗ïnh
+31. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Thanh to├ín h├│a ─æ╞ín
+32. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Vay cß║ºm cß╗æ sß╗ò tiß║┐t kiß╗çm
+33. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Vay Ti├¬u d├╣ng
+34. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Vay t├¡n chß║Ñp tß╗½ l╞░╞íng
+35. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n ─É─âng k├╜ vay thß║┐ chß║Ñp
+36. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng ─É─âng k├╜ vay thß║┐ chß║Ñp
+37. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n ─É─âng k├╜ vay t├¡n chß║Ñp
+38. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng ─É─âng k├╜ vay t├¡n chß║Ñp
+39. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n ─É─âng k├╜ Vay
+40. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß╗ün gß╗¡i c├│ kß╗│ hß║ín trß╗▒c tuyß║┐n
+41. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß║┐t kiß╗çm t├¡ch g├│p si├¬u linh hoß║ít
+42. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Mß╗ƒ tiß║┐t kiß╗çm
+43. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Mß╗ƒ t├ái khoß║ún c├í nh├ón
+44. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Mß╗ƒ t├ái khoß║ún c├í nh├ón
+45. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem danh s├ích kh├ích h├áng cß╗ºa t├┤i
+46. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Danh s├ích kh├ích h├áng cß╗ºa t├┤i
+47. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem chi tiß║┐t kh├ích h├áng cß╗ºa t├┤i
+48. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Mß╗ƒ thß║╗ Visa Infinite
+49. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Mß╗ƒ thß║╗ Visa Infinite
+50. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo an t├¡n dß╗Ñng
+51. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo an t├¡n dß╗Ñng
+52. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+53. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm phi nh├ón thß╗ì bß║úo hiß╗âm ├┤ t├┤
+54. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm nh├ón thß╗ì
+55. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm nh├ón thß╗ì
+56. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Tß║ío hß╗úp ─æß╗ông bß║úo hiß╗âm
+57. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem danh s├ích leads
+58. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Xem danh s├ích leads
+59. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem chi tiß║┐t leads
+60. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Cß║¡p nhß║¡t leads
+61. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng th├¬m mß╗¢i leads
+62. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Th├¬m mß╗¢i c╞í hß╗Öi
+63. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem danh s├ích c╞í hß╗Öi
+64. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Xem danh s├ích c╞í hß╗Öi
+65. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Tß║ío mß╗¢i lß╗ïch hß║╣n
+66. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Tß║ío mß╗¢i lß╗ïch hß║╣n
+67. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem danh s├ích lß╗ïch hß║╣n
+68. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Xem danh s├ích lß╗ïch hß║╣n
+69. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem danh s├ích ticket ─æ├ú tß║ío
+70. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Xem danh s├ích ticket ─æ├ú tß║ío
+71. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Th├¬m mß╗¢i ticket hß╗ù trß╗ú
+72. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Th├¬m mß╗¢i ticket hß╗ù trß╗ú
+73. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem danh s├ích hß╗ô s╞í
+74. Mß╗ƒ chß╗⌐c n─âng | Mß╗ƒ chß╗⌐c n─âng Xem danh s├ích hß╗ô s╞í
+75. H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Xem chi tiß║┐t hß╗ô s╞í
+76. Cha╠Ço ho╠ëi | C├óu cß║úm ╞ín
+77. Cha╠Ço ho╠ëi | C├óu cha╠Ço ho╠ëi
+78. Cha╠Ço ho╠ëi | C├óu khen
+79. Cha╠Ço ho╠ëi | C├óu ch├¬
+80. Cha╠Ço ho╠ëi | C├óu tß║ím biß╗çt
+81. H╞░╞í╠üng d├ó╠ân | Giß╗¢i thiß╗çu chß╗⌐c n─âng cß╗ºa app
+82. DOCUMENTS |Ch├¡nh s├ích t├ái khoß║ún
+83. DOCUMENTS | Ch├¡nh s├ích khuyß║┐n m├úi
+84. DOCUMENTS | Ch├¡nh s├ích Thß║╗
+85. DOCUMENTS | Ch├¡nh s├ích tiß║┐t kiß╗çm
+
+================================================================================
+Mß║¬U C├éU Hß╗ÄI TRONG Cß╗ÿT 'examples'
+================================================================================
+
+--- Intent: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün trong ng├ón h├áng ---
+Examples: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i d├╣ng c├╣ng ng├ón h├áng m├¼nh?
+C├ích chuyß╗ân khoß║ún nß╗Öi bß╗Ö tr├¬n app nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├íc b╞░ß╗¢c gß╗¡i tiß╗ün cho t├ái khoß║ún c├╣ng hß╗ç thß╗æng.
+T├┤i muß╗æn biß║┐t c├ích chuyß╗ân tiß╗ün cho mß╗Öt ng╞░ß╗¥i c┼⌐ng d├╣ng ng├ón h├áng n├áy.
+C├íc b╞░ß╗¢c thß╗▒c hiß╗çn chuyß╗ân khoß║ún c├╣ng bank l├á g├¼?
+Chß╗ë t├┤i c├ích bß║»n tiß╗ün cho bß║ín t├┤i d├╣ng c├╣ng app ng├ón h├áng n├áy vß╗¢i.
+Quy tr├¼nh chuyß╗ân khoß║ún nß╗Öi bß╗Ö nhanh nhß║Ñt hiß╗çn nay.
+Chuyß╗ân khoß║ún trong c├╣ng ng├ón h├áng th├¼ l├ám ß╗ƒ mß╗Ñc n├áo?
+T├┤i muß╗æn xem h╞░ß╗¢ng dß║½n chuyß╗ân tiß╗ün cho ng╞░ß╗¥i c├╣ng hß╗ç thß╗æng ng├ón h├áng.
+L├ám sao ─æß╗â thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün nß╗Öi bß╗Ö?
+C├ích chß╗ìn ng╞░ß╗¥i thß╗Ñ h╞░ß╗ƒng c├│ c├╣ng ng├ón h├áng vß╗¢i m├¼nh.
+H╞░ß╗¢ng dß║½n thao t├íc chuyß╗ân khoß║ún c├╣ng bank tr├¬n ─æiß╗çn thoß║íi.
+Cho hß╗Åi mß╗Ñc chuyß╗ân tiß╗ün nß╗Öi bß╗Ö nß║▒m ß╗ƒ ─æ├óu trong ß╗⌐ng dß╗Ñng?
+Muß╗æn gß╗¡i tiß╗ün cho ng╞░ß╗¥i c├╣ng bank th├¼ bß║Ñm v├áo phß║ºn n├áo?
+C├íc b╞░ß╗¢c ─æß╗â chuyß╗ân khoß║ún cho t├ái khoß║ún c├╣ng ng├ón h├áng.
+H╞░ß╗¢ng dß║½n chi tiß║┐t c├ích ck nß╗Öi bß╗Ö.
+C├ích chuyß╗ân tiß╗ün cho t├ái khoß║ún c├╣ng hß╗ç thß╗æng qua sß╗æ ─æiß╗çn thoß║íi.
+T├┤i cß║ºn t├¼m hiß╗âu vß╗ü t├¡nh n─âng chuyß╗ân khoß║ún trong c├╣ng ng├ón h├áng.
+L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün cho ng╞░ß╗¥i c├╣ng d├╣ng t├ái khoß║ún tß║íi ─æ├óy?
+H╞░ß╗¢ng dß║½n c├ích qu├⌐t m├ú QR ─æß╗â chuyß╗ân tiß╗ün nß╗Öi bß╗Ö.
+
+--- Intent: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Napas ---
+Examples: C├ích chuyß╗ân khoß║ún Napas tr├¬n ß╗⌐ng dß╗Ñng n├áy nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün nhanh 24/7.
+L├ám sao ─æß╗â d├╣ng dß╗ïch vß╗Ñ Napas ─æß╗â gß╗¡i tiß╗ün sang ng├ón h├áng kh├íc?
+Quy tr├¼nh thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch Napas nhß║¡n tiß╗ün ngay.
+Cho m├¼nh hß╗Åi c├ích chuyß╗ân khoß║ún li├¬n ng├ón h├áng nhanh qua Napas.
+Chuyß╗ân tiß╗ün Napas l├á g├¼ v├á l├ám thß║┐ n├áo ─æß╗â thß╗▒c hiß╗çn?
+C├íc b╞░ß╗¢c ─æß╗â bß║»n tiß╗ün tß╗⌐c th├¼ qua cß╗òng Napas.
+H╞░ß╗¢ng dß║½n chuyß╗ân khoß║ún nhanh ─æß║┐n sß╗æ t├ái khoß║ún bß║▒ng Napas.
+C├ích d├╣ng Napas ─æß╗â chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗ ng├ón h├áng kh├íc.
+Tß║íi sao t├┤i n├¬n chß╗ìn chuyß╗ân tiß╗ün Napas v├á c├ích d├╣ng ra sao?
+App chß╗ë t├┤i c├ích d├╣ng Napas ─æß╗â gß╗¡i tiß╗ün nhß║¡n ngay vß╗¢i.
+C├íc b╞░ß╗¢c x├íc thß╗▒c khi thß╗▒c hiß╗çn chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Napas.
+Chuyß╗ân tiß╗ün 24/7 qua Napas thß╗▒c hiß╗çn ß╗ƒ mß╗Ñc n├áo trong app?
+T├┤i muß╗æn chuyß╗ân tiß╗ün cho bß║ín nhß║¡n ─æ╞░ß╗úc lu├┤n, chß╗ë t├┤i c├ích l├ám Napas.
+H╞░ß╗¢ng dß║½n nß║íp hoß║╖c chuyß╗ân tiß╗ün th├┤ng qua cß╗òng thanh to├ín Napas.
+C├ích t├¼m ng├ón h├áng thß╗Ñ h╞░ß╗ƒng trong danh s├ích chuyß╗ân tiß╗ün Napas.
+Nß║┐u muß╗æn chuyß╗ân khoß║ún nhanh trong ng├áy lß╗à th├¼ d├╣ng Napas thß║┐ n├áo?
+L├ám sao ─æß╗â biß║┐t mß╗Öt giao dß╗ïch c├│ hß╗ù trß╗ú chuyß╗ân tiß╗ün nhanh Napas hay kh├┤ng?
+C├íc l╞░u ├╜ quan trß╗ìng khi sß╗¡ dß╗Ñng t├¡nh n─âng chuyß╗ân tiß╗ün Napas.
+H╞░ß╗¢ng dß║½n qu├⌐t m├ú VietQR ─æß╗â chuyß╗ân tiß╗ün nhanh qua Napas.
+
+--- Intent: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün Citad ---
+Examples: C├ích thß╗▒c hiß╗çn chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├íc b╞░ß╗¢c chuyß╗ân tiß╗ün th╞░ß╗¥ng li├¬n ng├ón h├áng.
+L├ám sao ─æß╗â chuyß╗ân tiß╗ün Citad cho c├íc giao dß╗ïch gi├í trß╗ï lß╗¢n?
+Quy tr├¼nh gß╗¡i tiß╗ün qua k├¬nh Citad cß╗ºa Ng├ón h├áng Nh├á n╞░ß╗¢c.
+Chuyß╗ân tiß╗ün Citad mß║Ñt bao l├óu v├á c├ích thß╗▒c hiß╗çn ra sao?
+H╞░ß╗¢ng dß║½n chuyß╗ân khoß║ún li├¬n ng├ón h├áng kh├┤ng phß║úi chuyß╗ân nhanh 24/7.
+T├┤i muß╗æn biß║┐t c├ích lß║¡p lß╗çnh chuyß╗ân tiß╗ün th╞░ß╗¥ng tr├¬n ß╗⌐ng dß╗Ñng.
+C├íc b╞░ß╗¢c ─æiß╗ün th├┤ng tin khi chuyß╗ân tiß╗ün qua hß╗ç thß╗æng Citad.
+C├ích chß╗ìn chi nh├ính ng├ón h├áng khi thß╗▒c hiß╗çn chuyß╗ân tiß╗ün Citad.
+Tß║íi sao giao dß╗ïch lß╗¢n n├¬n d├╣ng Citad v├á c├ích l├ám nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n t├┤i c├ích chuyß╗ân khoß║ún chß║¡m sang ng├ón h├áng kh├íc.
+C├íc quy ─æß╗ïnh vß╗ü thß╗¥i gian khi chuyß╗ân tiß╗ün qua k├¬nh Citad.
+L├ám thß║┐ n├áo ─æß╗â thß╗▒c hiß╗çn chuyß╗ân tiß╗ün li├¬n ng├ón h├áng trong giß╗¥ h├ánh ch├¡nh?
+T├┤i cß║ºn gß╗¡i mß╗Öt sß╗æ tiß╗ün rß║Ñt lß╗¢n, h├úy h╞░ß╗¢ng dß║½n t├┤i d├╣ng Citad.
+C├ích kiß╗âm tra trß║íng th├íi lß╗çnh chuyß╗ân tiß╗ün Citad ─æ├ú ─æi ch╞░a.
+H╞░ß╗¢ng dß║½n tra cß╗⌐u chi tiß║┐t giao dß╗ïch chuyß╗ân tiß╗ün qua Citad.
+C├íc th├┤ng tin bß║»t buß╗Öc khi thß╗▒c hiß╗çn chuyß╗ân tiß╗ün th╞░ß╗¥ng Citad l├á g├¼?
+L├ám sao ─æß╗â thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün kh├┤ng gß║Ñp qua Citad?
+H╞░ß╗¢ng dß║½n xß╗¡ l├╜ nß║┐u chuyß╗ân tiß╗ün Citad qu├í 24h ch╞░a nhß║¡n ─æ╞░ß╗úc.
+Quy tr├¼nh x├íc nhß║¡n lß╗çnh chuyß╗ân tiß╗ün Citad tß╗½ ph├¡a ng├ón h├áng.
+
+--- Intent: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n Ng├ón h├áng kh├íc ---
+Examples: L├ám thß║┐ n├áo ─æß╗â chuyß╗ân tiß╗ün tß╗½ app n├áy sang ng├ón h├áng kh├íc?
+H╞░ß╗¢ng dß║½n m├¼nh c├íc b╞░ß╗¢c gß╗¡i tiß╗ün li├¬n ng├ón h├áng.
+C├ích chuyß╗ân khoß║ún cho mß╗Öt ng╞░ß╗¥i kh├┤ng d├╣ng chung ng├ón h├áng vß╗¢i m├¼nh.
+T├┤i muß╗æn biß║┐t c├ích bß║»n tiß╗ün sang ng├ón h├áng bß║ín.
+Quy tr├¼nh thß╗▒c hiß╗çn lß╗çnh chuyß╗ân khoß║ún ngo├ái hß╗ç thß╗æng l├á g├¼?
+Chß╗ë m├¼nh c├ích ck ngoß║íi mß║íng tr├¬n ß╗⌐ng dß╗Ñng n├áy vß╗¢i.
+Muß╗æn gß╗¡i tiß╗ün sang Vietcombank tß╗½ t├ái khoß║ún n├áy th├¼ l├ám thß║┐ n├áo?
+C├íc thao t├íc cß║ºn thiß║┐t khi chuyß╗ân tiß╗ün kh├┤ng c├╣ng bank.
+H╞░ß╗¢ng dß║½n c├ích chß╗ìn ng├ón h├áng thß╗Ñ h╞░ß╗ƒng trong danh s├ích khi chuyß╗ân khoß║ún.
+L├ám sao ─æß╗â nhß║¡p th├┤ng tin ng╞░ß╗¥i nhß║¡n ß╗ƒ mß╗Öt ng├ón h├áng kh├íc?
+T├┤i muß╗æn t├¼m hiß╗âu vß╗ü ph├¡ v├á hß║ín mß╗⌐c chuyß╗ân tiß╗ün sang ng├ón h├áng kh├íc.
+C├ích thß╗▒c hiß╗çn mß╗Öt giao dß╗ïch chuyß╗ân tiß╗ün sang t├ái khoß║ún tß║íi ng├ón h├áng ─æß╗æi t├íc.
+Chuyß╗ân khoß║ún li├¬n ng├ón h├áng th├¼ mß║Ñt bao l├óu tiß╗ün mß╗¢i tß╗¢i n╞íi?
+H╞░ß╗¢ng dß║½n c├ích l╞░u mß║½u ng╞░ß╗¥i nhß║¡n ß╗ƒ ng├ón h├áng kh├íc ─æß╗â d├╣ng cho lß║ºn sau.
+App n├áy c├│ cho ph├⌐p chuyß╗ân tiß╗ün sang tß║Ñt cß║ú c├íc ng├ón h├áng Viß╗çt Nam kh├┤ng?
+C├ích t├¼m t├¬n ng├ón h├áng thß╗Ñ h╞░ß╗ƒng nhanh nhß║Ñt trong mß╗Ñc chuyß╗ân tiß╗ün.
+T├┤i cß║ºn thß╗▒c hiß╗çn mß╗Öt lß╗çnh chuyß╗ân khoß║ún ra ngo├ái hß╗ç thß╗æng bank m├¼nh ─æang d├╣ng.
+C├íc b╞░ß╗¢c x├íc thß╗▒c OTP khi gß╗¡i tiß╗ün cho ng╞░ß╗¥i d├╣ng bank ngo├ái l├á g├¼?
+H╞░ß╗¢ng dß║½n xß╗¡ l├╜ nß║┐u kh├┤ng t├¼m thß║Ñy ng├ón h├áng m├¼nh muß╗æn chuyß╗ân tiß╗ün ─æß║┐n.
+C├ích kiß╗âm tra trß║íng th├íi giao dß╗ïch khi chuyß╗ân tiß╗ün sang ng├ón h├áng kh├íc.
+
+--- Intent: H╞░╞í╠üng d├ó╠ân | H╞░ß╗¢ng dß║½n Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗ ---
+Examples: C├ích chuyß╗ân khoß║ún v├áo sß╗æ thß║╗ ng├ón h├áng nh╞░ thß║┐ n├áo?
+H╞░ß╗¢ng dß║½n m├¼nh gß╗¡i tiß╗ün bß║▒ng d├úy sß╗æ in tr├¬n mß║╖t tr╞░ß╗¢c thß║╗.
+L├ám sao ─æß╗â chuyß╗ân tiß╗ün khi chß╗ë c├│ sß╗æ thß║╗ m├á kh├┤ng c├│ sß╗æ t├ái khoß║ún?
+Quy tr├¼nh thß╗▒c hiß╗çn giao dß╗ïch chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗ ATM.
+T├┤i muß╗æn biß║┐t c├ích nhß║¡p 16 sß╗æ tr├¬n thß║╗ ─æß╗â gß╗¡i tiß╗ün.
+Chß╗ë m├¼nh c├ích bß║»n tiß╗ün v├áo thß║╗ Visa hoß║╖c Mastercard qua app vß╗¢i.
+Mß╗Ñc chuyß╗ân tiß╗ün qua sß╗æ thß║╗ nß║▒m ß╗ƒ phß║ºn n├áo trong menu?
+C├íc b╞░ß╗¢c thß╗▒c hiß╗çn chuyß╗ân tiß╗ün nhanh ─æß║┐n sß╗æ thß║╗ Napas.
+Tß║íi sao n├¬n d├╣ng sß╗æ thß║╗ ─æß╗â chuyß╗ân tiß╗ün v├á c├ích d├╣ng ra sao?
+C├ích ph├ón biß╗çt khi n├áo cß║ºn nhß║¡p sß╗æ thß║╗ v├á khi n├áo nhß║¡p sß╗æ t├ái khoß║ún.
+T├┤i c├│ sß╗æ thß║╗ cß╗ºa bß║ín t├┤i, l├ám thß║┐ n├áo ─æß╗â gß╗¡i tiß╗ün cho hß╗ì tr├¬n app?
+H╞░ß╗¢ng dß║½n c├ích qu├⌐t hoß║╖c chß╗Ñp mß║╖t thß║╗ ─æß╗â lß║Ñy sß╗æ thß║╗ chuyß╗ân tiß╗ün.
+C├íc l╞░u ├╜ quan trß╗ìng ─æß╗â tr├ính nhß║¡p sai sß╗æ thß║╗ khi giao dß╗ïch.
+L├ám thß║┐ n├áo ─æß╗â biß║┐t ng├ón h├áng cß╗ºa ng╞░ß╗¥i nhß║¡n c├│ hß╗ù trß╗ú nhß║¡n tiß╗ün qua sß╗æ thß║╗ kh├┤ng?
+H╞░ß╗¢ng dß║½n tra cß╗⌐u t├¬n ng╞░ß╗¥i thß╗Ñ h╞░ß╗ƒng tß╗▒ ─æß╗Öng khi nhß║¡p sß╗æ thß║╗.
+Chuyß╗ân tiß╗ün ─æß║┐n sß╗æ thß║╗ c├│ an to├án kh├┤ng v├á thß╗▒c hiß╗çn c├íc b╞░ß╗¢c thß║┐ n├áo?
+C├ích l╞░u danh s├ích sß╗æ thß║╗ ng╞░ß╗¥i nhß║¡n th╞░ß╗¥ng xuy├¬n.
+T├┤i muß╗æn thß╗▒c hiß╗çn mß╗Öt lß╗çnh chuyß╗ân tiß╗ün dß╗▒a tr├¬n d├úy sß╗æ thß║╗.
+L├ám sao ─æß╗â biß║┐t d├úy sß╗æ m├¼nh ─æang c├│ l├á sß╗æ thß║╗ hay sß╗æ t├ái khoß║ún?
+H╞░ß╗¢ng dß║½n xß╗¡ l├╜ khi hß╗ç thß╗æng b├ío lß╗ùi "Sß╗æ thß║╗ kh├┤ng hß╗úp lß╗ç" hoß║╖c "Thß║╗ kh├┤ng tß╗ôn tß║íi".
